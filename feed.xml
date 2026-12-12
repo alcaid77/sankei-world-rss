@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:02:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:13:06 +0000</lastBuildDate>
     <item>
       <title>「ふくのわプロジェクト」で繋ぐ支援の輪 衣類が変えるパラスポーツの未来 衣類を寄付してパラスポーツを応援しよう！</title>
       <link>https://www.sankei.com/article/20260407-TWVW43Z2BNAHLIGSULJSRHWT5Y/</link>
@@ -70,13 +70,6 @@
       <description>一部改良を受けた新しい日産「フェアレディZ NISMO（AT）」は魅力的なスポーツカーだった！ 『GQ JAPAN』ライフスタイルエディターのイナガキがリポー…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261012-PD37FGI22FNCXLAYCD4H2MNZKY/</guid>
       <pubDate>Mon, 12 Oct 2026 14:30:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>「中国にはまともなトイレなし」米ザカリア新報道官、動画チャンネルで発言</title>
-      <link>https://www.sankei.com/article/20261016-5RQEDK4QFJJV5LLDNEOD7YH53Q/</link>
-      <description>米ホワイトハウスのザカリア報道官は15日、保守系メディアの動画チャンネルで、2016年に中国の台頭が取りざたされた際に「中国にはまともなトイレさえないのに」と…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261016-5RQEDK4QFJJV5LLDNEOD7YH53Q/</guid>
-      <pubDate>Fri, 16 Oct 2026 10:43:43 +0900</pubDate>
     </item>
     <item>
       <title>新しいレクサスLBX登場 すっきりと奥深い走りが深化へ GQ新着カー</title>
@@ -149,6 +142,13 @@
       <pubDate>Fri, 27 Nov 2026 11:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>仙台市が酒気帯び運転の職員を懲戒免職 9月に摘発、罰金30万円の略式命令</title>
+      <link>https://www.sankei.com/article/20261127-YSXPVA6D2NMNZHKH5HWLUC4HII/</link>
+      <description>仙台市は27日、酒気帯び運転をしたとして、経済局中央卸売市場業務課の枝松由憲主任（57）を懲戒免職にした。主任は今月5日、道交法違反の罪で罰金30万円の略式命…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261127-YSXPVA6D2NMNZHKH5HWLUC4HII/</guid>
+      <pubDate>Fri, 27 Nov 2026 18:33:31 +0900</pubDate>
+    </item>
+    <item>
       <title>イタリアのメローニ首相がウクライナのゼレンスキー大統領に苦言 リビアでの露軍艦攻撃で</title>
       <link>https://www.sankei.com/article/20261128-WHCDTA4ZKJIBVO4UZ26X7Z7VZU/</link>
       <description>イタリアのメローニ首相は27日、ウクライナのゼレンスキー大統領と電話会談し、同国がリビアの海軍基地でロシア軍艦を攻撃したことについて、リビアの主権を侵害し、地…</description>
@@ -161,6 +161,13 @@
       <description>今年も残すところ約1カ月。年末年始が近づくと食べたくなる冬の味覚の代表格が、カニではないでしょうか。中でも“カニの王様”と呼ばれるタラバガニは特別な日の食卓に…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261130-C4YDDVFH3NBHLOFZUL5J2EMENM/</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>ロッキーズからFAの菅野智之「やるべき場所でしっかり投げられれば」</title>
+      <link>https://www.sankei.com/article/20261130-SJZGPV736ZMUZEAIFRH4ZEZPGM/</link>
+      <description>米大リーグ、ロッキーズからフリーエージェント（FA）になった菅野智之が30日、相模原市内で取材に応じ「野球を続けることには変わりない。与えられる場所でしっかり…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261130-SJZGPV736ZMUZEAIFRH4ZEZPGM/</guid>
+      <pubDate>Mon, 30 Nov 2026 17:11:26 +0900</pubDate>
     </item>
     <item>
       <title>「Ignite on Tour Japan On-demand」世界有数のサイバーセキュリティカンファレンスをオンデマンド配信中</title>
@@ -191,18 +198,18 @@
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>突き落とし事件で中国紙社説「刑事事件の国家問題化は卑劣な手口」 日本に安全確保要求</title>
-      <link>https://www.sankei.com/article/20261204-WG5P6CHYAVNIHKHLE2FZM7TGIE/</link>
-      <description>中国共産党機関紙、人民日報系の環球時報は4日付の社説で、東京のJR馬喰町駅のホームで女子大生が中国人留学生に突き落とされて死亡した事件に関し、「個人の刑事事件…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261204-WG5P6CHYAVNIHKHLE2FZM7TGIE/</guid>
-      <pubDate>Fri, 04 Dec 2026 13:48:32 +0900</pubDate>
-    </item>
-    <item>
       <title>16歳でAIミサイル企業を創業 “殺害コスト”削減を目指す 「欧米の同盟国守りたい」</title>
       <link>https://www.sankei.com/article/20261206-E3LBXLZCBRNDLO3U2OR2THLJEM/</link>
       <description>16歳のヘンリス・ダンズバーグスは高校を中退し、AI誘導ミサイルのスタートアップでYコンビネーターに採択された。ウクライナ侵攻を機に防衛分野に関心を抱き、欧米…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261206-E3LBXLZCBRNDLO3U2OR2THLJEM/</guid>
       <pubDate>Sun, 06 Dec 2026 15:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>休耕田を「ドジョウ田」に、眠れる農地を食料資源化 ベンチャー企業が大阪発プロジェクト</title>
+      <link>https://www.sankei.com/article/20261207-FCMJN4N7YNMWHLX56XE5G43TLM/</link>
+      <description>昔ながらの風景を残す休耕田でドジョウを養殖するという、新たなビジネスが全国に広がりつつある。仕掛けるのは、大阪府和泉市が拠点のベンチャー企業「DJプロジェクト…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261207-FCMJN4N7YNMWHLX56XE5G43TLM/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:35:13 +0900</pubDate>
     </item>
     <item>
       <title>ボリュームたっぷり！お徳用味付け数の子が年末限定でさらにお買い得！！</title>
@@ -254,32 +261,11 @@
       <pubDate>Thu, 10 Dec 2026 18:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>西武・渡部聖弥は今季2倍強の6400万円で更改 長谷川信哉は2000万円増の5400万円</title>
-      <link>https://www.sankei.com/article/20261210-WOKGXY4UORIDPPKB3PSHNU6NIE/</link>
-      <description>西武の渡部聖弥外野手が10日、埼玉県所沢市の球団事務所で契約交渉に臨み、今季の2倍強となる年俸6400万円で更改した。129試合で123安打、12本塁打をマー…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261210-WOKGXY4UORIDPPKB3PSHNU6NIE/</guid>
-      <pubDate>Thu, 10 Dec 2026 18:04:01 +0900</pubDate>
-    </item>
-    <item>
       <title>＜朝の詩＞手をつないで</title>
       <link>https://www.sankei.com/article/20261211-HR5TDKZMHBCSXE4WFWHD5IYLCY/</link>
       <description>二歳にはなって いるかしら？ 小さな体で ママの手をしっかり 握って歩いている ママは手はつないで いるけれど スマホを見つめながら 歩いている 二人黙って歩…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261211-HR5TDKZMHBCSXE4WFWHD5IYLCY/</guid>
       <pubDate>Fri, 11 Dec 2026 05:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>NY原油続落、終値81ドル台 世界的な供給増加見通しで売り優勢</title>
-      <link>https://www.sankei.com/article/20261211-ZBWAWYWDA5MFTKQSWKDH623XOI/</link>
-      <description>10日のニューヨーク・マーカンタイル取引所の原油先物相場は続落し、指標の米国産標準油種（WTI）の2027年1月渡しが前日比0.10ドル安の1バレル＝81.9…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261211-ZBWAWYWDA5MFTKQSWKDH623XOI/</guid>
-      <pubDate>Fri, 11 Dec 2026 07:27:41 +0900</pubDate>
-    </item>
-    <item>
-      <title>「文革は未完のままだ」楊海英氏と三浦小太郎氏が語る越境弾圧の苦難 文革60年㊤</title>
-      <link>https://www.sankei.com/article/20261211-PUA5H7ZBMNBIVMNZFATPONEYJA/</link>
-      <description>中国の文化大革命（文革）の発動から今年で60年を迎えた。中国内モンゴル自治区出身の文化人類学者、楊海英・静岡大教授と評論家の三浦小太郎氏は7日、国会内で開かれ…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261211-PUA5H7ZBMNBIVMNZFATPONEYJA/</guid>
-      <pubDate>Fri, 11 Dec 2026 10:34:25 +0900</pubDate>
     </item>
     <item>
       <title>健康意識を高めるウォーキングイベント「KANSAIウオーク」が大阪で開催[Sponsored]</title>
@@ -294,13 +280,6 @@
       <description>定年で引退する直前、大相撲秋場所の千秋楽で、大の里－安青錦の結びの一番をさばいた立行司、第39代木村庄之助（本名・洞沢裕司氏）だ。 背筋を伸ばし、引き揚げる両国国技館の花道で、観客が差し出す労（ねぎら）いの花束を庄之助は受け取らなかった。引退会見で、理由をこう語った。 ＜及時當勉励 歳月不待人＞。中国の詩人・陶淵明の詩の一節だ。＜時機を逃さず勉励すべし、歳月は人を待たない＞の意である。 妻に返した言葉は「入れる必要ない。あの世に行ってまでやりたくない」。鮮やかな装束を惜しげもなく人に渡し自身は土俵から潔く去る。39代庄之助の真骨頂、と思う。（黒沢潤）</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261211-KVJMZUTSE5IQLINWZZ356AM5XE/</guid>
       <pubDate>Fri, 11 Dec 2026 11:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>沖縄・尖閣諸島周辺に機関砲搭載の中国当局船4隻 48日連続、海保巡視船が警告</title>
-      <link>https://www.sankei.com/article/20261211-PSHGHM7DQVIYHLHWNJUTFWDJPQ/</link>
-      <description>沖縄県・尖閣諸島周辺の領海外側にある接続水域で11日、中国海警局の船4隻が航行しているのを海上保安庁の巡視船が確認した。尖閣周辺で中国当局の船が確認されるのは…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261211-PSHGHM7DQVIYHLHWNJUTFWDJPQ/</guid>
-      <pubDate>Fri, 11 Dec 2026 11:46:25 +0900</pubDate>
     </item>
     <item>
       <title>暖か冬アイテムが最大61%オフ！おすすめメンズアウター＆パンツ年末特別セール</title>
@@ -331,11 +310,25 @@
       <pubDate>Fri, 11 Dec 2026 14:17:59 +0900</pubDate>
     </item>
     <item>
+      <title>運動しなくても筋力・筋肉量は維持できるのか？ クレアチンに中高年層こそ注目すべき理由</title>
+      <link>https://www.sankei.com/article/20261211-4Z3AEDYCHVMP3N5FG4HYW6GOYM/</link>
+      <description>最近、何かと話題となっているサプリメントのひとつがクレアチンだ。脳の健康改善から骨の強度向上、そして筋肉がつきやすくなるとされるその効能により、健康長寿の分野…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261211-4Z3AEDYCHVMP3N5FG4HYW6GOYM/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:30:00 +0900</pubDate>
+    </item>
+    <item>
       <title>大学生の就活3カ月前倒しで政府調整、29年卒から適用 外資の「青田買い」横行で見直し</title>
       <link>https://www.sankei.com/article/20261211-36WXUZEHCVI2XFYW5OJM6VANQA/</link>
       <description>政府が大学生の就職活動のルールを見直し、日程を3カ月前倒しする方向で調整していることが11日、分かった。企業による採用選考の開始を6月1日以降から3月に、内定…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261211-36WXUZEHCVI2XFYW5OJM6VANQA/</guid>
       <pubDate>Fri, 11 Dec 2026 15:52:06 +0900</pubDate>
+    </item>
+    <item>
+      <title>ワインに夢中、サッカー日本代表元監督のフィリップ・トルシエ氏 「3-4-3」は人気</title>
+      <link>https://www.sankei.com/article/20261211-I3MK6VL2KNM25HQ5ABHAS5SGOU/</link>
+      <description>サッカー日本代表元監督のフィリップ・トルシエ氏（71）が日仏の文化の懸け橋になるべく奔走している。</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261211-I3MK6VL2KNM25HQ5ABHAS5SGOU/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:15:13 +0900</pubDate>
     </item>
     <item>
       <title>寝台特急「サンライズ」出発30分早まる 高松や出雲、大阪も 来年3月にダイヤ改正</title>
@@ -373,18 +366,18 @@
       <pubDate>Fri, 11 Dec 2026 18:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>米商務長官、対中輸出規制違反「さらに起訴」と強調 半導体流出「対策強化」とフアン氏</title>
-      <link>https://www.sankei.com/article/20261211-GJE6D24GPRIY3CY2LX2L4KKDKM/</link>
-      <description>【ワシントン＝塩原永久】ラトニック米商務長官は10日、米国の対中輸出規制違反に関連し、「今後さらに多くの起訴が行われるだろう」と述べた。米司法省が8日、米エヌ…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261211-GJE6D24GPRIY3CY2LX2L4KKDKM/</guid>
-      <pubDate>Fri, 11 Dec 2026 19:39:43 +0900</pubDate>
+      <title>新宿アルタ跡地に複合ビル 31年完成、大型ビジョンは中層階に設置</title>
+      <link>https://www.sankei.com/article/20261211-GV5DGMMGWNPOHLD4WGRWM63TCM/</link>
+      <description>不動産大手のダイビル（大阪市）は11日、東京都新宿区にあった「新宿アルタ」の跡地に、商業施設やオフィスが入る複合ビルを建設する再開発計画を公表した。特徴だった…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261211-GV5DGMMGWNPOHLD4WGRWM63TCM/</guid>
+      <pubDate>Fri, 11 Dec 2026 18:50:04 +0900</pubDate>
     </item>
     <item>
-      <title>「中国は日本の国際秩序への見方を注視」 言論NPOが「日中戦略対話」報告会</title>
-      <link>https://www.sankei.com/article/20261211-2WTWG6DQ4BLDDOI3EIFIQDYOYI/</link>
-      <description>民間非営利団体「言論NPO」（東京、工藤泰志代表）は11日、11月末に中国上海市で中国のシンクタンク「上海国際問題研究院」と開いた日中双方の専門家による「日中…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261211-2WTWG6DQ4BLDDOI3EIFIQDYOYI/</guid>
-      <pubDate>Fri, 11 Dec 2026 21:18:06 +0900</pubDate>
+      <title>JX金属と米投資会社、ルワンダ鉱山に共同投資 3000万ドル拠出で重要鉱物の確保へ</title>
+      <link>https://www.sankei.com/article/20261211-7YT3377VDJHTTAJY44FM5R7G7I/</link>
+      <description>非鉄金属大手のJX金属は米投資会社C5キャピタルと共同で、アフリカ中部ルワンダの鉱山会社トリニティ・メタルズへの出資で合意した。両社は計3000万ドル（約46…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261211-7YT3377VDJHTTAJY44FM5R7G7I/</guid>
+      <pubDate>Fri, 11 Dec 2026 23:21:19 +0900</pubDate>
     </item>
     <item>
       <title>小学校で給食のみそ汁に金属片混入 児童が飲み込んだ可能性も 京都・向日</title>
@@ -401,60 +394,11 @@
       <pubDate>Sat, 12 Dec 2026 07:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>米で拘束のロシア人特派員、解放へ プーチン氏「トランプ大統領から連絡が来た」</title>
-      <link>https://www.sankei.com/article/20261212-BQZGOEKCXBL6XAIKIMI7S5AFTQ/</link>
-      <description>ロシアのプーチン大統領は11日、米国で拘束されている露国営テレビのアキンチェンコ特派員について、「トランプ米大統領から身柄を解放すると決定したとの連絡を受けた…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-BQZGOEKCXBL6XAIKIMI7S5AFTQ/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:53:59 +0900</pubDate>
-    </item>
-    <item>
-      <title>軍用ヘリ墜落、13人死亡 ソマリア、エンジン不調か 物資を輸送した帰り</title>
-      <link>https://www.sankei.com/article/20261212-R5DNGYHE4JODJPIJRMMKIQ7DSQ/</link>
-      <description>アフリカ東部ソマリアで11日、軍用ヘリコプターが墜落する事故があり、搭乗していた13人全員が死亡した。エンジンの不調が原因とみられる。ソマリア政府が発表した。…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-R5DNGYHE4JODJPIJRMMKIQ7DSQ/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:59:29 +0900</pubDate>
-    </item>
-    <item>
-      <title>ウクライナの首都キーウで爆弾テロ軍幹部殺害 ロシア軍、バス攻撃で計25人死亡</title>
-      <link>https://www.sankei.com/article/20261212-QTOZYAPFQBPFJFRUW36QXYOREM/</link>
-      <description>ウクライナの首都キーウ中心部で11日、車が爆発し、4人が死亡した。検察はテロとして捜査を始めた。地元メディアによると、死亡したのはウクライナ軍の准将ら軍人3人…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-QTOZYAPFQBPFJFRUW36QXYOREM/</guid>
-      <pubDate>Sat, 12 Dec 2026 08:03:34 +0900</pubDate>
-    </item>
-    <item>
-      <title>ロシアが年末年始の停戦合意 トランプ米大統領が表明、捕虜交換も クリスマスに合わせ</title>
-      <link>https://www.sankei.com/article/20261212-S5HDIJPPCJPLFCQCU47ZNW62EM/</link>
-      <description>トランプ米大統領は11日、ロシアのプーチン大統領と電話会談した。トランプ氏はSNSで、プーチン氏がウクライナと年末年始の12月31日～来年1月2日、ロシア正教…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-S5HDIJPPCJPLFCQCU47ZNW62EM/</guid>
-      <pubDate>Sat, 12 Dec 2026 08:10:03 +0900</pubDate>
-    </item>
-    <item>
-      <title>ドイツのメルツ首相「イスラエルの味方」 アイゼンコット新首相と電話会談</title>
-      <link>https://www.sankei.com/article/20261212-RR5WY3TGXFNG5IZFMDWO3FE6QI/</link>
-      <description>ドイツのメルツ首相は11日、イスラエルのアイゼンコット新首相と電話会談した。ドイツ政府が発表した。メルツ氏は、ドイツはナチス時代のホロコースト（ユダヤ人大量虐…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-RR5WY3TGXFNG5IZFMDWO3FE6QI/</guid>
-      <pubDate>Sat, 12 Dec 2026 08:12:26 +0900</pubDate>
-    </item>
-    <item>
       <title>ドイツがレーダー配備検討 英紙報道、東欧2カ国に ロシアの弾道ミサイルへの防衛体制</title>
       <link>https://www.sankei.com/article/20261212-MURA2SLSFVNLFPK26FGYKIEOMU/</link>
       <description>英紙フィナンシャル・タイムズ電子版は11日、ドイツ政府が北大西洋条約機構（NATO）によるロシアの弾道ミサイルへの防衛体制を強化するため、ポーランドとルーマニ…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261212-MURA2SLSFVNLFPK26FGYKIEOMU/</guid>
       <pubDate>Sat, 12 Dec 2026 08:17:41 +0900</pubDate>
-    </item>
-    <item>
-      <title>米中首脳が今年4回目の首脳会談へ 過去3回協議の「台湾、貿易、AI」が焦点</title>
-      <link>https://www.sankei.com/article/20261212-DC7P5FD3ZZMMZNG33K2HHUAMNE/</link>
-      <description>【ワシントン＝杉本康士】トランプ米大統領と中国の習近平国家主席は14、15日に米南部フロリダ州で開かれる20カ国・地域（G20）首脳会議に合わせて今年4回目と…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-DC7P5FD3ZZMMZNG33K2HHUAMNE/</guid>
-      <pubDate>Sat, 12 Dec 2026 08:19:59 +0900</pubDate>
-    </item>
-    <item>
-      <title>ロシアがウクライナとの年末年始停戦「合意」、トランプ氏発表 ゼレンスキー氏も支持表明</title>
-      <link>https://www.sankei.com/article/20261212-5T7GVMQPPNIDVCC5JXUOKZUSUU/</link>
-      <description>【ワシントン＝本間英士】トランプ米大統領は11日、ロシアのプーチン大統領と電話会談し、31日～来年1月2日の年末年始とロシア正教のクリスマスに合わせた6～8日…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-5T7GVMQPPNIDVCC5JXUOKZUSUU/</guid>
-      <pubDate>Sat, 12 Dec 2026 08:22:20 +0900</pubDate>
     </item>
     <item>
       <title>ルビオ米国務長官が政権離脱準備か ABC報道、大統領選を視野に来年の外遊前倒し</title>
@@ -464,39 +408,11 @@
       <pubDate>Sat, 12 Dec 2026 08:26:17 +0900</pubDate>
     </item>
     <item>
-      <title>AIで偽動画や偽アカが巧妙化 台湾地方選で見えた中国の「認知戦」、ロシアと連携も 国際情勢分析</title>
-      <link>https://www.sankei.com/article/20261212-X5D3BRZRENLXNM7KBT2KEEW4Q4/</link>
-      <description>11月28日投開票の台湾の統一地方選を巡り、中国による選挙介入の手口が巧妙化している実態が、台湾当局への取材で浮かび上がった。偽動画や台湾市民を装ったSNSの…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-X5D3BRZRENLXNM7KBT2KEEW4Q4/</guid>
-      <pubDate>Sat, 12 Dec 2026 08:30:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>NY原油、大幅続落77ドル台 4カ月ぶり安値水準 米下院が対イラン軍事作戦の停止で</title>
-      <link>https://www.sankei.com/article/20261212-YCFMSR2GNRKRVFK4UIO4YF77OE/</link>
-      <description>11日のニューヨーク・マーカンタイル取引所の原油先物相場は大幅続落し、指標の米国産標準油種（WTI）の2027年1月渡しが前日比4.71ドル安の1バレル＝77…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-YCFMSR2GNRKRVFK4UIO4YF77OE/</guid>
-      <pubDate>Sat, 12 Dec 2026 08:31:56 +0900</pubDate>
-    </item>
-    <item>
       <title>サイバー攻撃で非常事態 米東部メリーランド州宣言、25州で確認</title>
       <link>https://www.sankei.com/article/20261212-3KCRPWIJQVJ75IYGHKMRIJWXIQ/</link>
       <description>米東部メリーランド州のムーア知事は11日、増加する州政府機関へのサイバー攻撃に対する対応を強化するため、非常事態を宣言した。米メディアによると、今月に入って少…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261212-3KCRPWIJQVJ75IYGHKMRIJWXIQ/</guid>
       <pubDate>Sat, 12 Dec 2026 08:49:48 +0900</pubDate>
-    </item>
-    <item>
-      <title>米ミルウォーキーのイスラム教施設で銃撃 2人死傷、容疑者も死亡</title>
-      <link>https://www.sankei.com/article/20261212-3AFQJTWGUVM4HAGAQWYVQTWCFI/</link>
-      <description>米中西部ウィスコンシン州の最大都市ミルウォーキーにあるイスラム教施設で11日、銃撃事件があり、1人が死亡、1人が負傷した。容疑者1人も死亡した。ABCテレビが…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-3AFQJTWGUVM4HAGAQWYVQTWCFI/</guid>
-      <pubDate>Sat, 12 Dec 2026 08:50:58 +0900</pubDate>
-    </item>
-    <item>
-      <title>ヨルダン川西岸入植者の「行政拘禁」を復活 イスラエル、暴力に対策</title>
-      <link>https://www.sankei.com/article/20261212-UMA5C4PGJVJU7BGRPCFK2TUFWE/</link>
-      <description>イスラエルのリーベルマン国防相は11日、占領地ヨルダン川西岸のユダヤ人入植者に対する「行政拘禁」措置を復活させると発表した。治安上危険と判断した対象者を、起訴…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-UMA5C4PGJVJU7BGRPCFK2TUFWE/</guid>
-      <pubDate>Sat, 12 Dec 2026 08:54:52 +0900</pubDate>
     </item>
     <item>
       <title>米世論「野党と妥協」74％ トランプ大統領に対話転換要求 中間選挙大敗で</title>
@@ -506,46 +422,130 @@
       <pubDate>Sat, 12 Dec 2026 08:56:47 +0900</pubDate>
     </item>
     <item>
-      <title>宮川花子さん死去 72歳 夫婦漫才「宮川大助・花子」で人気、多発性骨髄腫で闘病</title>
-      <link>https://www.sankei.com/article/20261212-ACJOYAX2BFMRNAH64Y6AYBMV6A/</link>
-      <description>多発性骨髄腫で闘病していた夫婦漫才コンビ「宮川大助・花子」の宮川花子（みやがわ・はなこ、本名・松下美智代＝まつした・みちよ）さんが11日死去した。72歳。大阪…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-ACJOYAX2BFMRNAH64Y6AYBMV6A/</guid>
-      <pubDate>Sat, 12 Dec 2026 09:04:25 +0900</pubDate>
-    </item>
-    <item>
-      <title>G20首脳会議が14日開幕、トランプ流GS外交の成否は 友敵の論理奏功も米の魅力半減</title>
-      <link>https://www.sankei.com/article/20261212-EHWGCMN4XZKYVDDUDDD3EMS7QM/</link>
-      <description>【ワシントン 杉本康士】20カ国・地域（G20）首脳会議は14日、米南部フロリダ州で開幕する。議長役のトランプ米大統領はメンバー国の南アフリカを排除する一方、…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-EHWGCMN4XZKYVDDUDDD3EMS7QM/</guid>
-      <pubDate>Sat, 12 Dec 2026 09:26:03 +0900</pubDate>
-    </item>
-    <item>
-      <title>退役軍人議員の処分認めず 米高裁 トランプ政権の「違法な命令」への拒否要求巡り</title>
-      <link>https://www.sankei.com/article/20261212-FEMAA6RCUVK4VGIC56EZRQPVAY/</link>
-      <description>米首都ワシントンの連邦高裁は11日、トランプ政権の「違法な命令」に従わないよう軍人らに呼びかけた野党民主党のケリー上院議員に対する国防総省の行政処分を一時差し…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-FEMAA6RCUVK4VGIC56EZRQPVAY/</guid>
-      <pubDate>Sat, 12 Dec 2026 09:26:14 +0900</pubDate>
-    </item>
-    <item>
-      <title>ネトフリがサッカーW杯の米放映権 2大会分、計6000億円規模 フォックス「失望した」</title>
-      <link>https://www.sankei.com/article/20261212-HY5WGOAASRLF5COF7MJBO3AUQQ/</link>
-      <description>米動画配信大手ネットフリックスが、2030年と34年のサッカー男子ワールドカップ（W杯）の米国での放映権を獲得したと、米ブルームバーグ通信が11日、関係者の話…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-HY5WGOAASRLF5COF7MJBO3AUQQ/</guid>
-      <pubDate>Sat, 12 Dec 2026 09:44:36 +0900</pubDate>
-    </item>
-    <item>
-      <title>米ゴールドマン・サックス、若手採用1割減を検討 投資銀行対象、AI効率化</title>
-      <link>https://www.sankei.com/article/20261212-HQO65NB5AFPUBOANAYXR3SNLMI/</link>
-      <description>米ブルームバーグ通信は11日、米金融大手ゴールドマン・サックス（GS）が投資銀行部門の若手採用を年間で少なくとも1割減らすことを検討していると報じた。人工知能…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-HQO65NB5AFPUBOANAYXR3SNLMI/</guid>
-      <pubDate>Sat, 12 Dec 2026 09:52:29 +0900</pubDate>
-    </item>
-    <item>
       <title>トランプ米政権の連邦検事人事措置を審理 最高裁、上院の承認迂回で</title>
       <link>https://www.sankei.com/article/20261212-LTJS6GAVMZPBZLS5JFFJY7KPPM/</link>
       <description>米連邦最高裁は11日、上院の承認を迂回して、連邦検事を起用するトランプ政権の人事措置の合法性について審理することを決めた。下級審は違法と判断し、政権が上訴して…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261212-LTJS6GAVMZPBZLS5JFFJY7KPPM/</guid>
       <pubDate>Sat, 12 Dec 2026 09:56:32 +0900</pubDate>
+    </item>
+    <item>
+      <title>「トランプ氏移民政策は犯罪的」民主党に回帰するヒスパニック有権者の「裏切られた思い」 国際情勢分析</title>
+      <link>https://www.sankei.com/article/20261212-R4DWMZ43QJPZZDAWYRZPW2SDV4/</link>
+      <description>11月3日に投開票された米中間選挙は、トランプ大統領の与党・共和党が大敗し、野党・民主党が歴史的勝利を収めた。その一因に、「最大の浮動票層」と呼ばれるヒスパニ…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-R4DWMZ43QJPZZDAWYRZPW2SDV4/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>ウクライナ首都で爆弾テロ 軍幹部殺害 ロシア軍、南部でもバス攻撃 25人死亡</title>
+      <link>https://www.sankei.com/article/20261212-AZ6X33KBJRK4RDFVDBM24NKFC4/</link>
+      <description>ウクライナの首都キーウ中心部で11日、車が爆発し、4人が死亡した。検察はテロとして捜査を始めた。地元メディアによると、死亡したのはウクライナ軍の准将ら軍人3人…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-AZ6X33KBJRK4RDFVDBM24NKFC4/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:01:49 +0900</pubDate>
+    </item>
+    <item>
+      <title>「麻薬船」を攻撃2人殺害 中南米を管轄する米南方軍 東太平洋で</title>
+      <link>https://www.sankei.com/article/20261212-I4YPQKFYAVPPDK7M245SEKFQRE/</link>
+      <description>中南米を管轄する米南方軍は11日、麻薬密輸に関与したとして、東太平洋で活動していた船舶を同日攻撃し、乗組員2人を殺害したとX（旧ツイッター）で発表した。トラン…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-I4YPQKFYAVPPDK7M245SEKFQRE/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:17:16 +0900</pubDate>
+    </item>
+    <item>
+      <title>金正恩総書記が住民生活の向上強調 平壌郊外で工場完工式に出席 娘や妻も同行</title>
+      <link>https://www.sankei.com/article/20261212-LPXCIDNLCRL7VKM5PLQFBSVCL4/</link>
+      <description>北朝鮮メディアは12日、金正恩朝鮮労働党総書記が平壌郊外の江南郡を11日に訪れ、工場の完工式に出席したと報じた。各地に工場や商業施設を建設する経済振興策の一環…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-LPXCIDNLCRL7VKM5PLQFBSVCL4/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:20:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>子どもが安心できる世界を 韓国の男性グループ「TXT」が国連でスピーチ</title>
+      <link>https://www.sankei.com/article/20261212-P6OJDIMCFVJOFKPPXBBVGOCGXE/</link>
+      <description>米ニューヨークの国連本部で11日、国連児童基金（ユニセフ）創設80周年を記念するイベントが開かれた。韓国の男性グループ「TOMORROW X TOGETHER…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-P6OJDIMCFVJOFKPPXBBVGOCGXE/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:23:14 +0900</pubDate>
+    </item>
+    <item>
+      <title>トルコ亡命に圧力か トランプ米政権、キューバ指導部に 軍事作戦の可能性も</title>
+      <link>https://www.sankei.com/article/20261212-GSPJ7R2TZRKMHNVFJOYPYU3CFQ/</link>
+      <description>米紙ニューヨーク・タイムズは11日、トランプ政権がキューバ指導部に対し、トルコに亡命するよう圧力をかけていると報じた。今年1月にベネズエラのマドゥロ大統領を拘…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-GSPJ7R2TZRKMHNVFJOYPYU3CFQ/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:26:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>情報機関に資料開示要求 ドイツ極右州内相「資料を精査し評価する」 自党監視で</title>
+      <link>https://www.sankei.com/article/20261212-MK47FAGZSNLVPCFUY3DQA7PCZM/</link>
+      <description>ドイツ東部ザクセン・アンハルト州の内相に就任した極右、ドイツのための選択肢（AfD）のビュットナー氏は11日、AfDを極右団体として監視している情報機関に関連…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-MK47FAGZSNLVPCFUY3DQA7PCZM/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:30:43 +0900</pubDate>
+    </item>
+    <item>
+      <title>ベセント財務長官に責任転嫁画策か エヌビディアの半導体中国流出でラトニック商務長官</title>
+      <link>https://www.sankei.com/article/20261212-SWYNWD2YJ5IL5O6U62B6Q744LI/</link>
+      <description>米紙ウォールストリート・ジャーナル（WSJ）は11日、米エヌビディアの先端半導体の中国流出問題で、ラトニック商務長官がベセント財務長官に責任を転嫁しようと画策…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-SWYNWD2YJ5IL5O6U62B6Q744LI/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:34:20 +0900</pubDate>
+    </item>
+    <item>
+      <title>ゲイツ氏、AI悪用警告 サイバー攻撃「毎週発生」 米政府による規制訴え</title>
+      <link>https://www.sankei.com/article/20261212-7VE2UE5ZTFKPTCS6E3QMPU6QT4/</link>
+      <description>米CNBCテレビは11日、米IT大手マイクロソフト（MS）創業者のビル・ゲイツ氏が、高度な人工知能（AI）の悪用で来年にかけてサイバー攻撃の件数が増加し「毎週…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-7VE2UE5ZTFKPTCS6E3QMPU6QT4/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:38:19 +0900</pubDate>
+    </item>
+    <item>
+      <title>高市早苗首相、13日から米国訪問へ G20サミット出席 トランプ氏との会談目指す</title>
+      <link>https://www.sankei.com/article/20261212-MYBVTU3YKVOU3JDIC7VPL64MAM/</link>
+      <description>政府は11日、高市早苗首相が20カ国・地域首脳会議（G20サミット）に出席するため、13～17日の日程で米国を訪問すると発表した。首相はルールに基づく国際経済…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-MYBVTU3YKVOU3JDIC7VPL64MAM/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:39:54 +0900</pubDate>
+    </item>
+    <item>
+      <title>米サウジの原子力協定不透明 トランプ大統領がイスラエルとの国交正常化要求</title>
+      <link>https://www.sankei.com/article/20261212-2UZF7ZL5DBLMDHOG3FL6IAYNK4/</link>
+      <description>米紙ウォールストリート・ジャーナルは11日、米国がサウジアラビアと署名した民生用の原子力技術を提供する協定を巡り、トランプ大統領が発効前にイスラエルと国交を正…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-2UZF7ZL5DBLMDHOG3FL6IAYNK4/</guid>
+      <pubDate>Sat, 12 Dec 2026 11:30:43 +0900</pubDate>
+    </item>
+    <item>
+      <title>米、政府閉鎖を回避へ つなぎ予算案が議会通過 調整難航で下院案がそのまま採決</title>
+      <link>https://www.sankei.com/article/20261212-5PVD3XTHWVMCJG54WFRFU6WLQ4/</link>
+      <description>米上院は11日、来年3月までの政府支出を賄うつなぎ予算案を賛成多数で可決した。米メディアが報じた。下院は既に可決しており、議会を通過した。トランプ大統領の署名…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-5PVD3XTHWVMCJG54WFRFU6WLQ4/</guid>
+      <pubDate>Sat, 12 Dec 2026 11:39:16 +0900</pubDate>
+    </item>
+    <item>
+      <title>トランプ大統領のメール「削除」 FRB理事、利下げ要請で 文面に目新しい内容なし</title>
+      <link>https://www.sankei.com/article/20261212-FMYWN4MYBNK2TNZXRTCOIZ5KCY/</link>
+      <description>米連邦準備制度理事会（FRB）のウォラー理事は11日、トランプ大統領が利下げを求めて理事らに送ったメールについて「受け取った。読んで削除した」と述べた。文面に…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-FMYWN4MYBNK2TNZXRTCOIZ5KCY/</guid>
+      <pubDate>Sat, 12 Dec 2026 11:41:54 +0900</pubDate>
+    </item>
+    <item>
+      <title>米国防当局者、高市首相「安保経費GDP比3％」に不満か 「米国は国防費3.5％要求」</title>
+      <link>https://www.sankei.com/article/20261212-MB74227UNFPWPERL2B7LFL767Q/</link>
+      <description>【ワシントン＝杉本康士】米国防総省当局者は11日、高市早苗首相が令和13年度の安全保障関連経費を20兆円程度とし、国内総生産（GDP）比3％に相当すると表明し…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-MB74227UNFPWPERL2B7LFL767Q/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:08:44 +0900</pubDate>
+    </item>
+    <item>
+      <title>和平実現へ新政権と協力 国連総長報道官 イスラエル新政権発足に祝意</title>
+      <link>https://www.sankei.com/article/20261212-3QVGKV2EF5L57M2DU2AMJYZEHI/</link>
+      <description>国連のドゥジャリク事務総長報道官は11日の記者会見で、イスラエルのアイゼンコット新政権が発足したことに祝意を表明し、同国とパレスチナ間の「公正で永続的な和平」…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-3QVGKV2EF5L57M2DU2AMJYZEHI/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:29:29 +0900</pubDate>
+    </item>
+    <item>
+      <title>「今井記者の期待を裏切らないよう」国民・玉木氏、拘束の道新記者の早期解放へ政府に要請</title>
+      <link>https://www.sankei.com/article/20261212-5A366ELV3VGU3LE6X7HQFB2S44/</link>
+      <description>国民民主党の玉木雄一郎代表は11日夜、国会内で記者団に対し、ロシアでスパイ容疑により拘束されている北海道新聞の今井裕紀記者が「日本国民であることをここまでうれ…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-5A366ELV3VGU3LE6X7HQFB2S44/</guid>
+      <pubDate>Sat, 12 Dec 2026 13:49:17 +0900</pubDate>
+    </item>
+    <item>
+      <title>押さえつけられ障害者死亡 栃木の施設1週間虐待13件 指定取り消し 通報なし</title>
+      <link>https://www.sankei.com/article/20261212-ZW6UWLP7KRILXK33XEWAKEVVZQ/</link>
+      <description>栃木県は12日までに、小山市の「東都社会福祉」が運営する障害者福祉施設「グループホームサンシティ」で、職員に押さえつけられた障害者が死亡したと発表した。職員5…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261212-ZW6UWLP7KRILXK33XEWAKEVVZQ/</guid>
+      <pubDate>Sat, 12 Dec 2026 13:59:06 +0900</pubDate>
     </item>
   </channel>
 </rss>
