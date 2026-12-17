@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:43:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:32:09 +0000</lastBuildDate>
     <item>
       <title>「ふくのわプロジェクト」で繋ぐ支援の輪 衣類が変えるパラスポーツの未来 衣類を寄付してパラスポーツを応援しよう！</title>
       <link>https://www.sankei.com/article/20260407-TWVW43Z2BNAHLIGSULJSRHWT5Y/</link>
@@ -128,13 +128,6 @@
       <pubDate>Fri, 27 Nov 2026 11:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>イタリアのメローニ首相がウクライナのゼレンスキー大統領に苦言 リビアでの露軍艦攻撃で</title>
-      <link>https://www.sankei.com/article/20261128-WHCDTA4ZKJIBVO4UZ26X7Z7VZU/</link>
-      <description>イタリアのメローニ首相は27日、ウクライナのゼレンスキー大統領と電話会談し、同国がリビアの海軍基地でロシア軍艦を攻撃したことについて、リビアの主権を侵害し、地…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261128-WHCDTA4ZKJIBVO4UZ26X7Z7VZU/</guid>
-      <pubDate>Sat, 28 Nov 2026 10:55:13 +0900</pubDate>
-    </item>
-    <item>
       <title>カニの王様「タラバガニ」ホイル焼き、鍋、雑炊でうまさ満喫</title>
       <link>https://www.sankei.com/article/20261130-C4YDDVFH3NBHLOFZUL5J2EMENM/</link>
       <description>今年も残すところ約1カ月。年末年始が近づくと食べたくなる冬の味覚の代表格が、カニではないでしょうか。中でも“カニの王様”と呼ばれるタラバガニは特別な日の食卓に…</description>
@@ -184,6 +177,13 @@
       <pubDate>Wed, 09 Dec 2026 13:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>ベトナム首都でトランプタワー計画公表 86階建て、米大統領に取り入り…通商利益目的か</title>
+      <link>https://www.sankei.com/article/20261209-TFCWGCRL4NMF5GES7I2AXNWPLY/</link>
+      <description>ハノイ市当局は9日までに、市北西部の開発が進む地区に86階建てのトランプタワーが建設される計画だと公表した。米通商代表部（USTR）が公表した通商法301条に…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261209-TFCWGCRL4NMF5GES7I2AXNWPLY/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:42:24 +0900</pubDate>
+    </item>
+    <item>
       <title>「情報漏えい、その時企業はどう動く？～経営企画・法務・役員クラスに届ける、実践的クライシスマネジメント～」12月22日（火）オンラインセミナー開催</title>
       <link>https://www.sankei.com/article/20261210-PXO2KQEI6RFELGKRHFBXWBC7TM/</link>
       <description>産経新聞社は、オンラインセミナー「【緊急開催】情報漏えい、その時企業はどう動く？～経営企画・法務・役員クラスに届ける、実践的クライシスマネジメント～」を12月…</description>
@@ -226,11 +226,11 @@
       <pubDate>Sat, 12 Dec 2026 14:30:00 +0900</pubDate>
     </item>
     <item>
-      <title>中国商務省がGMなど米自動車メーカー呼び出し 中国車販売禁止法案を牽制、対抗措置示唆</title>
-      <link>https://www.sankei.com/article/20261212-HNTR2M6GUZO2NGCXBLESHRAYVQ/</link>
-      <description>【北京＝三塚聖平】中国商務省は12日までに、ゼネラル・モーターズ（GM）など米自動車メーカーを呼び出して聞き取り調査を行った。同省が12日、報道官談話として発…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261212-HNTR2M6GUZO2NGCXBLESHRAYVQ/</guid>
-      <pubDate>Sat, 12 Dec 2026 20:53:35 +0900</pubDate>
+      <title>馬喰町駅ホーム突き落とし、新潮「『中国人留学生』を死刑にできない日本」花田紀凱 花田紀凱の週刊誌ウォッチング（1108）</title>
+      <link>https://www.sankei.com/article/20261213-VOVHP2TKDVP3HOEWKPE2HRZJMU/</link>
+      <description>今月号の『文芸春秋』を見て、驚いた、というよりあきれた。</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261213-VOVHP2TKDVP3HOEWKPE2HRZJMU/</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
     </item>
     <item>
       <title>「格好の標的」となるアジア系 NY暴行死に浮かぶ差別感情「私たちは透明人間じゃない」 海外事件簿</title>
@@ -254,6 +254,13 @@
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>「世界の亀山モデル」亀山第2工場、850億円でルネサスに売却 シャープの構造改革節目</title>
+      <link>https://www.sankei.com/article/20261215-Z2S4QN6ZNFOXNBXLZSBQIDAVTA/</link>
+      <description>シャープは15日、中小型の液晶パネルを生産していた亀山第2工場（三重県亀山市）を半導体大手のルネサスエレクトロニクスに850億円で売却したと発表した。2027…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261215-Z2S4QN6ZNFOXNBXLZSBQIDAVTA/</guid>
+      <pubDate>Tue, 15 Dec 2026 19:02:27 +0900</pubDate>
+    </item>
+    <item>
       <title>「日本の首相も気分を害するだろう」食事しながら討議提案 トランプ氏、独特な気遣い</title>
       <link>https://www.sankei.com/article/20261216-7TI2NOKPDZF25JY5LMR2H5XSKA/</link>
       <description>トランプ米大統領は15日、米マイアミ近郊のドラルで開かれた20カ国・地域首脳会議（G20サミット）2日目の全体会合の冒頭、時間短縮のため昼食を取りながら討議す…</description>
@@ -268,20 +275,6 @@
       <pubDate>Wed, 16 Dec 2026 14:30:00 +0900</pubDate>
     </item>
     <item>
-      <title>六花亭、クレカ不正利用疑い8件に 情報流出は4800件超</title>
-      <link>https://www.sankei.com/article/20261216-YXMQVMQAERM4LEGNOT33VFWX5I/</link>
-      <description>菓子メーカー六花亭（北海道帯広市）のオンラインショップで入力されたクレジットカード情報が流出した可能性がある問題で、同社は16日、利用客からの申し出による不正…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261216-YXMQVMQAERM4LEGNOT33VFWX5I/</guid>
-      <pubDate>Wed, 16 Dec 2026 15:35:14 +0900</pubDate>
-    </item>
-    <item>
-      <title>東証続落 終値は165円安 値ごろ感のある銘柄買い戻しも 金利低下で三菱UFJは下落</title>
-      <link>https://www.sankei.com/article/20261216-OBIAFLZLKZLFNPZ77DRSEWMHCY/</link>
-      <description>16日の東京株式市場の日経平均株価（225種）は続落した。終値は前日比165円10銭安の5万8033円11銭。前日の米国市場で主要株価指数がそろって下落した流…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261216-OBIAFLZLKZLFNPZ77DRSEWMHCY/</guid>
-      <pubDate>Wed, 16 Dec 2026 16:24:28 +0900</pubDate>
-    </item>
-    <item>
       <title>台湾・金門島から約3キロに中国が新空港開港へ 27年1月、統一に向けた地ならしか</title>
       <link>https://www.sankei.com/article/20261216-7PQSUGRIMVJQJFT4PQXEB2XGHE/</link>
       <description>中国国務院（政府）台湾事務弁公室の陳斌華報道官は16日の記者会見で、台湾の離島、金門島から約3キロの距離に中国の新空港が来年1月21日に開港するとし「金門島民…</description>
@@ -289,11 +282,11 @@
       <pubDate>Wed, 16 Dec 2026 16:35:05 +0900</pubDate>
     </item>
     <item>
-      <title>IHI、品質不正で一時生産停止 福島の航空エンジン工場 自衛隊向け装備品も</title>
-      <link>https://www.sankei.com/article/20261216-MT2Y7FPF6ZK37JDBWAIBSLVJRY/</link>
-      <description>防衛大手のIHIが福島県内の工場で航空エンジン関連製品の品質に関する不正があったとして、一部製品の生産や出荷を見合わせていたことが16日、同社への取材で分かっ…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261216-MT2Y7FPF6ZK37JDBWAIBSLVJRY/</guid>
-      <pubDate>Wed, 16 Dec 2026 17:33:51 +0900</pubDate>
+      <title>中国外務省、習氏と首相の会話について説明避ける 「日中関係に関する立場は明確」</title>
+      <link>https://www.sankei.com/article/20261216-JTOEM2SHYFPN3GFK4J3VCP6TJU/</link>
+      <description>【北京＝三塚聖平】中国外務省の郭嘉昆報道官は16日の記者会見で、習近平国家主席と高市早苗首相が20カ国・地域（G20）首脳会議の場で会話したことに関し、「中日…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261216-JTOEM2SHYFPN3GFK4J3VCP6TJU/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:56:14 +0900</pubDate>
     </item>
     <item>
       <title>台湾の外交部、トランプ氏発言巡り「事実歪曲」と中国外務省に反論 「認知戦の一環」</title>
@@ -301,6 +294,13 @@
       <description>【台北＝西見由章】台湾の外交部（外務省に相当）は16日、トランプ米大統領が米中首脳会談で「台湾地区の指導者の考え方や行動を支持しない」と表明したと中国側が発表…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261216-J6DLFOVWBVOXRDYWKYF7JNX24Y/</guid>
       <pubDate>Wed, 16 Dec 2026 19:02:03 +0900</pubDate>
+    </item>
+    <item>
+      <title>和歌山県、クマ捕獲上限を生息数の14.5%に引き上げ 被害増加受け来年4月から適用</title>
+      <link>https://www.sankei.com/article/20261216-BARM3TXFKJKSPBN6M3TLNK5CWA/</link>
+      <description>全国各地で相次ぐクマの被害を受け、県は、ツキノワグマの管理計画で人や農作物への被害を防ぐために設定されている捕獲数の上限を生息数の8％（約37頭）から14.5…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261216-BARM3TXFKJKSPBN6M3TLNK5CWA/</guid>
+      <pubDate>Wed, 16 Dec 2026 19:10:00 +0900</pubDate>
     </item>
     <item>
       <title>NY円、162円台前半 日米金利差が続くとの観測、円売りドル買い先行</title>
@@ -324,13 +324,6 @@
       <pubDate>Thu, 17 Dec 2026 08:41:26 +0900</pubDate>
     </item>
     <item>
-      <title>米中首脳が貿易ルートの協議継続で合意 王毅氏が表明、貿易戦争の休戦延長は明らかにせず</title>
-      <link>https://www.sankei.com/article/20261217-7QHAVXIJFBNFJDQBVOI6EYXAKA/</link>
-      <description>【北京＝三塚聖平】中国の王毅外相は17日までに、習近平国家主席とトランプ米大統領が15日に米フロリダ州で行った会談で、経済貿易ルートでの協議を継続することで合…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-7QHAVXIJFBNFJDQBVOI6EYXAKA/</guid>
-      <pubDate>Thu, 17 Dec 2026 08:59:57 +0900</pubDate>
-    </item>
-    <item>
       <title>G20、史上最も透明な国際会議に 「分断の世界」を生中継 トランプ劇場の敢闘賞は… パリの窓</title>
       <link>https://www.sankei.com/article/20261217-YGD7LLII4VLV5PQHBHV5KQMP7Y/</link>
       <description>米マイアミで開かれた20カ国・地域（G20）首脳会議は、予想通り「トランプ劇場」の様相となった。政治成果が薄い一方、G20史上、最も透明な会議になった。首脳発…</description>
@@ -343,34 +336,6 @@
       <description>国連総会（193カ国）本会議は16日、北朝鮮の人権侵害を非難し、日本や韓国の拉致被害者の即時帰還を求める欧州連合（EU）提出の決議案を95カ国の賛成多数で正式…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261217-W7CYU2PEPRJWFGHDB5PU35V4NM/</guid>
       <pubDate>Thu, 17 Dec 2026 09:27:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>グーグルが高性能防御AI発表 政府や基盤企業に限定提供</title>
-      <link>https://www.sankei.com/article/20261217-A4YFIE4XDNOXXOUJYTTKM3T3RE/</link>
-      <description>米IT大手グーグルは16日、サイバー攻撃への防御に特化した人工知能（AI）モデル「ジェミニ・チタニウム」を発表した。ソフトウエアの未知の弱点を見つけ、修正する…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-A4YFIE4XDNOXXOUJYTTKM3T3RE/</guid>
-      <pubDate>Thu, 17 Dec 2026 09:27:52 +0900</pubDate>
-    </item>
-    <item>
-      <title>弾道ミサイル迎撃システム「フレイヤ」、年明け実験へ 欧州とウクライナが共同開発</title>
-      <link>https://www.sankei.com/article/20261217-ATNNCBO2GRPSBBMCXSHRU74C3U/</link>
-      <description>欧州諸国とウクライナでつくる「弾道ミサイル迎撃連合」は16日、パリで会合を開いた。フランスのマクロン大統領は終了後、ウクライナのゼレンスキー大統領と記者会見し…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-ATNNCBO2GRPSBBMCXSHRU74C3U/</guid>
-      <pubDate>Thu, 17 Dec 2026 09:37:29 +0900</pubDate>
-    </item>
-    <item>
-      <title>次の国連事務総長、まだ決まらない 11回目投票でも選ばれず…65年ぶり「代行」現実味</title>
-      <link>https://www.sankei.com/article/20261217-XIHXC2YRX5OHHC3DNVJPR4E2UU/</link>
-      <description>【ワシントン＝本間英士】国連安全保障理事会（15カ国）は16日、今年末に任期満了を迎える国連のグテレス事務総長の後任候補に対する第11回非公式投票を米ニューヨ…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-XIHXC2YRX5OHHC3DNVJPR4E2UU/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:49:34 +0900</pubDate>
-    </item>
-    <item>
-      <title>グーグル1600億円支払いと対策強化で和解 保護者同意なく子供にAI、米当局提訴</title>
-      <link>https://www.sankei.com/article/20261217-7RF6ZVZEWNNKLBXZMAJPB5L5GQ/</link>
-      <description>米連邦取引委員会（FTC）は16日、米IT大手グーグルが生成AI（人工知能）「ジェミニ」を保護者の同意なく13歳未満の子供が使える状態にしていたとして提訴し、…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-7RF6ZVZEWNNKLBXZMAJPB5L5GQ/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:54:32 +0900</pubDate>
     </item>
     <item>
       <title>存在感示すパキスタンに10年ぶりの円借款再開を調査 サウジ防衛の「現金化」に懸念も インド太平洋考</title>
@@ -415,13 +380,6 @@
       <pubDate>Thu, 17 Dec 2026 11:41:45 +0900</pubDate>
     </item>
     <item>
-      <title>イオン、PB34品目を値下げ 19日から期間限定 クリスマス、年末年始に役立つ食料品など</title>
-      <link>https://www.sankei.com/article/20261217-5SY7VRPTQBJEXL2YBD2LKPLRQU/</link>
-      <description>イオンは17日、プライベートブランド（PB）「トップバリュ」の34品目を19日から来年1月3日までの期間限定で値下げすると発表した。食料品やトイレットペーパー…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-5SY7VRPTQBJEXL2YBD2LKPLRQU/</guid>
-      <pubDate>Thu, 17 Dec 2026 11:46:20 +0900</pubDate>
-    </item>
-    <item>
       <title>米4州、米中のAI大手を提訴 「核兵器開発競争」になぞらえ 十分な安全確保を要求</title>
       <link>https://www.sankei.com/article/20261217-OODGPDMIDBN3POJTXPVKNOA5AU/</link>
       <description>【ワシントン＝塩原永久】米西部ニューメキシコ州など4州の司法長官は16日、米国と中国の人工知能（AI）開発大手に対し、十分な安全対策を欠いたまま高リスクなAI…</description>
@@ -443,13 +401,6 @@
       <pubDate>Thu, 17 Dec 2026 12:20:06 +0900</pubDate>
     </item>
     <item>
-      <title>〝飲める氷〟アイススラリー機能初搭載 三菱電機が冷蔵庫新製品 暑熱対策ニーズに照準</title>
-      <link>https://www.sankei.com/article/20261217-4HAYISB6KJK2BGEHOGNYGBQ4SE/</link>
-      <description>三菱電機は17日、冷蔵庫の2027年度の新製品2機種を27年2月5日に発売すると発表した。細かい氷の粒と液体が混ざり〝飲める氷〟と呼ばれる「アイススラリー」を…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-4HAYISB6KJK2BGEHOGNYGBQ4SE/</guid>
-      <pubDate>Thu, 17 Dec 2026 13:00:58 +0900</pubDate>
-    </item>
-    <item>
       <title>ヤンマーがノルウェーの養殖設備大手を約1000億円で買収 日本の水産業をどう変えるか</title>
       <link>https://www.sankei.com/article/20261217-WEIK57ZXHRJS7MRD54KSPIBJAY/</link>
       <description>農業機械大手のヤンマーが、ノルウェーの養殖設備大手のAKVA groupを約1,000億円で傘下に収めた。いけすを海中に沈める養殖手法やAIによる給餌支援など…</description>
@@ -464,20 +415,6 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>ソフトウエア欠陥と作業判断ミス重なる NTTドコモ、11月に3度の通信障害</title>
-      <link>https://www.sankei.com/article/20261217-2VXSSEQLB5IVBDZ3NNLYNBYBAA/</link>
-      <description>NTTドコモは17日、東京都内で記者会見を開き、11月に3度続けて起きた通信障害の原因はソフトウエアの欠陥（バグ）と作業判断ミスが重なったためだったと発表した…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-2VXSSEQLB5IVBDZ3NNLYNBYBAA/</guid>
-      <pubDate>Thu, 17 Dec 2026 15:02:47 +0900</pubDate>
-    </item>
-    <item>
-      <title>ナイフ携行、腕にタトゥー「異常な軍事オタク」逮捕の陸自OB素顔知人は「経験浅い」</title>
-      <link>https://www.sankei.com/article/20261217-E2HZ2DLPQBMCDDLNO3EV4PCRSE/</link>
-      <description>陸上自衛隊弘前駐屯地の3等陸尉が集団暴行を受けて死亡した事件で、長野県警に傷害容疑で逮捕された5人のうちの1人、阿部亮容疑者（35）＝兵庫県尼崎市＝は陸自を退…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-E2HZ2DLPQBMCDDLNO3EV4PCRSE/</guid>
-      <pubDate>Thu, 17 Dec 2026 15:54:11 +0900</pubDate>
-    </item>
-    <item>
       <title>三菱重工社長、原潜導入「技術的には白紙の状態」 政府の要請あれば対応</title>
       <link>https://www.sankei.com/article/20261217-ODNA7KC4SFL5XLADEYQNYNII3E/</link>
       <description>国内防衛最大手の三菱重工業の伊藤栄作社長は17日、政府が導入の可否を検討する原子力潜水艦に関し「技術的にできるのかどうかについては、現時点で白紙の状態だ」と述…</description>
@@ -485,11 +422,11 @@
       <pubDate>Thu, 17 Dec 2026 16:34:03 +0900</pubDate>
     </item>
     <item>
-      <title>ロッテ新加入の小園海斗「また一からのスタートの気持ち」 ゾンビたばこ巡り広島退団</title>
-      <link>https://www.sankei.com/article/20261217-AZ3AVOIIFVOU5MKDLAJDQFSLQU/</link>
-      <description>ロッテに新加入した小園海斗内野手が17日、ZOZOマリンスタジアムで取材に応じ「今回、いろいろな件でご心配をおかけしました。また野球をする機会を与えていただい…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-AZ3AVOIIFVOU5MKDLAJDQFSLQU/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:24:29 +0900</pubDate>
+      <title>三菱自・新型「パジェロ」国内販売開始 世界有数ラリー「アフリカエコレース」に参戦</title>
+      <link>https://www.sankei.com/article/20261217-GI2GLDBXEZK5DKRHGCLKFDYOUU/</link>
+      <description>三菱自動車は17日、約7年ぶりにスポーツタイプ多目的車（SUV）である新型「パジェロ」の国内販売を開始した。併せて、2027年1月24日から開催される世界有数…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-GI2GLDBXEZK5DKRHGCLKFDYOUU/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:39:54 +0900</pubDate>
     </item>
     <item>
       <title>アスクル、サイバー攻撃で顧客離れ 9月中間期は黒字転換も「売り上げ回復に時間」</title>
@@ -497,13 +434,6 @@
       <description>通販大手のアスクルが前年に受けたランサムウエアによるサイバー攻撃の「後遺症」に苦しんでいる。17日に発表した2026年11月中間連結決算では連結純損益の黒字転…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261217-WPGNYPMNEVKE7GL74DWRXR6UVQ/</guid>
       <pubDate>Thu, 17 Dec 2026 17:24:38 +0900</pubDate>
-    </item>
-    <item>
-      <title>知床沈没、2審も無罪主張 1審実刑の運航会社社長 即日結審、来年3月判決</title>
-      <link>https://www.sankei.com/article/20261217-7MMERIF5PRMNJBXJZ4TX5KFGZA/</link>
-      <description>北海道・知床半島沖で2022年、観光船「KAZU Ⅰ」が沈没し乗客乗員計26人全員が死亡、行方不明となった事故で業務上過失致死罪に問われ、一審で禁錮5年の実刑…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-7MMERIF5PRMNJBXJZ4TX5KFGZA/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:25:51 +0900</pubDate>
     </item>
     <item>
       <title>中国が日台の包括的経済枠組みに「断固反対」 反発し日本に抗議 「台湾問題で挑発するな」</title>
@@ -520,18 +450,81 @@
       <pubDate>Thu, 17 Dec 2026 17:29:30 +0900</pubDate>
     </item>
     <item>
-      <title>睡眠時無呼吸症候群で居眠り 危険運転致死罪問われた男が初公判で起訴内容認める</title>
-      <link>https://www.sankei.com/article/20261217-6WBPZ63D6FLTXI27TZKX5IFRII/</link>
-      <description>「睡眠時無呼吸症候群（SAS）」による居眠り状態で車を運転し、男性をはねて死亡させたとして、危険運転致死の罪に問われた原直樹被告（34）の初公判が17日、東京…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-6WBPZ63D6FLTXI27TZKX5IFRII/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:30:43 +0900</pubDate>
+      <title>米中が貿易戦争の「休戦」を延長へ 新期限は不明、中国商務省が方針を明らかに</title>
+      <link>https://www.sankei.com/article/20261217-5Z3XGRS2IVLRBO7HZ7RGMAHHYA/</link>
+      <description>【北京＝三塚聖平】中国商務省の黄玲（こうれい）（こう・れい）報道官は17日の記者会見で、来月に期限を迎える貿易戦争の「休戦」を延長する方針を明らかにした。トラ…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-5Z3XGRS2IVLRBO7HZ7RGMAHHYA/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:49:56 +0900</pubDate>
     </item>
     <item>
-      <title>データセンターと地域の共生、来年半ばに自治体や事業者向け新指針を策定 政府行動計画</title>
-      <link>https://www.sankei.com/article/20261217-CVJ3GQDCY5OYBLW4E5AQX43EIM/</link>
-      <description>政府は17日の関係省庁連絡会議で、データセンター（DC）の立地に関する実行計画を決定した。人工知能（AI）の普及に伴うDCの整備が今後加速することを念頭に、D…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-CVJ3GQDCY5OYBLW4E5AQX43EIM/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:31:50 +0900</pubDate>
+      <title>エプスタイン文書で拒否権 トランプ米大統領、開示法案に反発 過去の交流に疑念も</title>
+      <link>https://www.sankei.com/article/20261217-SPZ6VT5XSJKVFBBG23GDZHRQRY/</link>
+      <description>トランプ米大統領は16日、少女らの性的人身売買罪で起訴されて自殺した富豪エプスタイン氏に関する資料の追加開示を政府に強制できるようにする法案に対し、拒否権を行…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-SPZ6VT5XSJKVFBBG23GDZHRQRY/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:22:22 +0900</pubDate>
+    </item>
+    <item>
+      <title>在日中国大使館でチベットの写真展 「平和解放」から75年を回顧 「発展と変化を実感」</title>
+      <link>https://www.sankei.com/article/20261217-SMINBOTVINMADEC53AMXJC675Q/</link>
+      <description>在日中国大使館で17日、中国が1951年にチベットを「平和解放」してから今年で75年となったのを回顧する写真展が開かれた。</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-SMINBOTVINMADEC53AMXJC675Q/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:24:11 +0900</pubDate>
+    </item>
+    <item>
+      <title>フィリピンのドゥテルテ副大統領に弾劾評決 不正蓄財問われ罷免、次期大統領選出馬難しく</title>
+      <link>https://www.sankei.com/article/20261217-2HEP6FO3KFKOJPXPYTICG7STMA/</link>
+      <description>不正蓄財を問われたフィリピンのサラ・ドゥテルテ副大統領（48）に対する弾劾裁判で、比上院は17日、同氏に有罪の評決を下した。次期大統領選の有力候補とされたドゥ…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-2HEP6FO3KFKOJPXPYTICG7STMA/</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:30 +0900</pubDate>
+    </item>
+    <item>
+      <title>候補選手が実力アピール Bプレミア、2027年1月のドラフトに向け「コンバイン」開催</title>
+      <link>https://www.sankei.com/article/20261217-MBL3QEHRDVKOHA3Z25TO5ISBYU/</link>
+      <description>バスケットボールBリーグは17日、来年1月28日の第2回Bプレミア（1部）新人ドラフトに向けて志望届を出した選手が実力を披露する「コンバイン」を横浜市で開いた…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-MBL3QEHRDVKOHA3Z25TO5ISBYU/</guid>
+      <pubDate>Thu, 17 Dec 2026 19:51:18 +0900</pubDate>
+    </item>
+    <item>
+      <title>将棋・棋王戦挑決第1局、渡辺明九段が石井七段破る 藤井聡太棋王への挑戦は第2局へ</title>
+      <link>https://www.sankei.com/article/20261217-XYUUD4I46BNRRIX2MPMI52244A/</link>
+      <description>将棋の藤井聡太棋王（24）＝竜王・名人・王位・棋聖・王将との六冠＝への挑戦権を争う第52期棋王戦コナミグループ杯（共同通信社主催）挑戦者決定戦第1局は17日、…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-XYUUD4I46BNRRIX2MPMI52244A/</guid>
+      <pubDate>Thu, 17 Dec 2026 21:12:11 +0900</pubDate>
+    </item>
+    <item>
+      <title>愛子さまが各国駐日大使らに伝統のカモ猟ご紹介 1羽捕獲、ご放鳥も 千葉の新浜鴨場</title>
+      <link>https://www.sankei.com/article/20261217-IMWVYI2IUFOHZI7UOW4X4USH6I/</link>
+      <description>天皇、皇后両陛下の長女、敬宮（としのみや）愛子さまは17日、千葉県市川市の宮内庁新浜（しんはま）鴨場で駐日外国大使らを接待された。伝統のカモ猟を紹介する皇室の…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-IMWVYI2IUFOHZI7UOW4X4USH6I/</guid>
+      <pubDate>Thu, 17 Dec 2026 21:12:22 +0900</pubDate>
+    </item>
+    <item>
+      <title>体操女子の杉原愛子、ロス五輪「出たい」 27歳、3度目への意欲明言</title>
+      <link>https://www.sankei.com/article/20261217-DGM2RGS7TFOLTNOX2CF676QUEQ/</link>
+      <description>体操女子の杉原愛子（アローヴラボ・TRyAS）が17日、東京都内で取材に応じ、2028年ロサンゼルス五輪について「『前向き』というワードで濁してきたが、今は出…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-DGM2RGS7TFOLTNOX2CF676QUEQ/</guid>
+      <pubDate>Thu, 17 Dec 2026 21:12:24 +0900</pubDate>
+    </item>
+    <item>
+      <title>「金盗まれた」東京・上野の喫茶店から通報、取引装い4000万円相当被害か 男2人逃走</title>
+      <link>https://www.sankei.com/article/20261217-RTDHEGQA4RNMRHY77XM6VO56TQ/</link>
+      <description>17日午後6時20分ごろ、東京都台東区上野の喫茶店で50代の男性客から「金を盗まれた」と110番通報があった。事件当時、男性は男2人と約4000万円相当の金の…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-RTDHEGQA4RNMRHY77XM6VO56TQ/</guid>
+      <pubDate>Thu, 17 Dec 2026 21:14:16 +0900</pubDate>
+    </item>
+    <item>
+      <title>分娩単価55万円 出産無償化の制度設計を大筋了承 社会保障審議会 加算金含む水準に要望</title>
+      <link>https://www.sankei.com/article/20261217-MVSHLCOL2ROMBPF2EZFXXFQR2Y/</link>
+      <description>厚生労働省の社会保障審議会（厚労相の諮問機関）は17日の部会で、出産費用を無償化する新制度の基本設計を大筋で了承した。年内に議論をとりまとめ、その後は中央社会…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-MVSHLCOL2ROMBPF2EZFXXFQR2Y/</guid>
+      <pubDate>Thu, 17 Dec 2026 21:16:08 +0900</pubDate>
+    </item>
+    <item>
+      <title>兵庫の旧加古川図書館、カフェや学習センターへ 活用候補者に富士コンピュータ</title>
+      <link>https://www.sankei.com/article/20261217-ESUVXAJKURLORMITHNONTNQE7Q/</link>
+      <description>加古川市を代表する近代建築「旧加古川図書館」を巡り、建物を活用する民間事業者を募集していた同市は、私立相生学院高校を運営する「富士コンピュータ」（加古川市）を…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-ESUVXAJKURLORMITHNONTNQE7Q/</guid>
+      <pubDate>Thu, 17 Dec 2026 21:18:47 +0900</pubDate>
     </item>
   </channel>
 </rss>
