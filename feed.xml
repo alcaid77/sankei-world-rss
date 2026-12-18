@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:32:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:29:49 +0000</lastBuildDate>
     <item>
       <title>「ふくのわプロジェクト」で繋ぐ支援の輪 衣類が変えるパラスポーツの未来 衣類を寄付してパラスポーツを応援しよう！</title>
       <link>https://www.sankei.com/article/20260407-TWVW43Z2BNAHLIGSULJSRHWT5Y/</link>
@@ -135,6 +135,13 @@
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>イタリアのメローニ首相がウクライナのゼレンスキー大統領に苦言 リビアでの露軍艦攻撃で</title>
+      <link>https://www.sankei.com/article/20261128-WHCDTA4ZKJIBVO4UZ26X7Z7VZU/</link>
+      <description>イタリアのメローニ首相は27日、ウクライナのゼレンスキー大統領と電話会談し、同国がリビアの海軍基地でロシア軍艦を攻撃したことについて、リビアの主権を侵害し、地…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261128-WHCDTA4ZKJIBVO4UZ26X7Z7VZU/</guid>
+      <pubDate>Sat, 28 Nov 2026 10:55:13 +0900</pubDate>
+    </item>
+    <item>
       <title>「Ignite on Tour Japan On-demand」世界有数のサイバーセキュリティカンファレンスをオンデマンド配信中</title>
       <link>https://www.sankei.com/article/20261130-PIEMKMBTP5FYFDN6UQULYUPJSY/</link>
       <description>「Ignite on Tour Japan On-demand」（主催：パロアルトネットワークス株式会社、協力：産経新聞社）を期間限定でオンデマンド配信中、視…</description>
@@ -168,6 +175,13 @@
       <description>16歳のヘンリス・ダンズバーグスは高校を中退し、AI誘導ミサイルのスタートアップでYコンビネーターに採択された。ウクライナ侵攻を機に防衛分野に関心を抱き、欧米…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261206-E3LBXLZCBRNDLO3U2OR2THLJEM/</guid>
       <pubDate>Sun, 06 Dec 2026 15:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>休耕田を「ドジョウ田」に、眠れる農地を食料資源化 ベンチャー企業が大阪発プロジェクト</title>
+      <link>https://www.sankei.com/article/20261207-FCMJN4N7YNMWHLX56XE5G43TLM/</link>
+      <description>昔ながらの風景を残す休耕田でドジョウを養殖するという、新たなビジネスが全国に広がりつつある。仕掛けるのは、大阪府和泉市が拠点のベンチャー企業「DJプロジェクト…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261207-FCMJN4N7YNMWHLX56XE5G43TLM/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:35:13 +0900</pubDate>
     </item>
     <item>
       <title>「2027年版」航空新聞社 航空カレンダー全5種ラインナップ紹介 世界の軍用機・旅客機から航空自衛隊まで</title>
@@ -247,11 +261,11 @@
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>AIの自律的な進化を阻む“怠け癖”、新たなベンチマークで明らかに</title>
-      <link>https://www.sankei.com/article/20261216-SBJYHGAWHZMMJP6KBWIUAIRXXM/</link>
-      <description>人間の介入なしにAIが自らを改良し続ける「再帰的自己改善」の実現に向け、開発競争が激化している。しかし、新たな検証結果によると、最先端のAIモデルでさえ、自己…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261216-SBJYHGAWHZMMJP6KBWIUAIRXXM/</guid>
-      <pubDate>Wed, 16 Dec 2026 14:30:00 +0900</pubDate>
+      <title>「日本の首相も気分を害するだろう」食事しながら討議提案 トランプ氏、独特な気遣い</title>
+      <link>https://www.sankei.com/article/20261216-7TI2NOKPDZF25JY5LMR2H5XSKA/</link>
+      <description>トランプ米大統領は15日、米マイアミ近郊のドラルで開かれた20カ国・地域首脳会議（G20サミット）2日目の全体会合の冒頭、時間短縮のため昼食を取りながら討議す…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261216-7TI2NOKPDZF25JY5LMR2H5XSKA/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:01:08 +0900</pubDate>
     </item>
     <item>
       <title>台湾・金門島から約3キロに中国が新空港開港へ 27年1月、統一に向けた地ならしか</title>
@@ -268,13 +282,6 @@
       <pubDate>Thu, 17 Dec 2026 07:32:12 +0900</pubDate>
     </item>
     <item>
-      <title>国連、北朝鮮に拉致被害者の即時帰還求める決議案採択 22年連続、米は棄権</title>
-      <link>https://www.sankei.com/article/20261217-W7CYU2PEPRJWFGHDB5PU35V4NM/</link>
-      <description>国連総会（193カ国）本会議は16日、北朝鮮の人権侵害を非難し、日本や韓国の拉致被害者の即時帰還を求める欧州連合（EU）提出の決議案を95カ国の賛成多数で正式…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-W7CYU2PEPRJWFGHDB5PU35V4NM/</guid>
-      <pubDate>Thu, 17 Dec 2026 09:27:00 +0900</pubDate>
-    </item>
-    <item>
       <title>存在感示すパキスタンに10年ぶりの円借款再開を調査 サウジ防衛の「現金化」に懸念も インド太平洋考</title>
       <link>https://www.sankei.com/article/20261217-NGHC6PCCIZJKPMP5H3S6JWTRX4/</link>
       <description>米国とイランの対立で仲介国となっているパキスタンに対し、日本による円借款の10年ぶりの再開に向けた調査が始まった。円借款は、パキスタン財政の悪化で停止していた…</description>
@@ -282,11 +289,18 @@
       <pubDate>Thu, 17 Dec 2026 11:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>日航サーチャージも最高水準に 27年1～2月発券の北米・欧州路線は片道6万5000円</title>
-      <link>https://www.sankei.com/article/20261217-6A7ZK2B66ZICFGHY4UNYLY26EM/</link>
-      <description>日本航空は17日、2027年1、2月発券分の国際線の燃油特別付加運賃（燃油サーチャージ）を、過去最高に並ぶ水準へ引き上げると発表した。全日本空輸もすでに最高水…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261217-6A7ZK2B66ZICFGHY4UNYLY26EM/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:56:48 +0900</pubDate>
+      <title>秘密警察創始者の銅像「復活」の動き再燃 露政権中枢が賛意も反対根強く、統制占う試金石</title>
+      <link>https://www.sankei.com/article/20261217-AGBBKIV23BL4FNJ3F6T5QTVI7U/</link>
+      <description>ソ連末期に撤去されたソ連秘密警察の創始者ジェルジンスキーの銅像をモスクワ市内にある旧国家保安委員会（KGB）＝現・連邦保安局（FSB）＝本部前に戻す動きが再燃…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-AGBBKIV23BL4FNJ3F6T5QTVI7U/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:20:06 +0900</pubDate>
+    </item>
+    <item>
+      <title>ヤンマーがノルウェーの養殖設備大手を約1000億円で買収 日本の水産業をどう変えるか</title>
+      <link>https://www.sankei.com/article/20261217-WEIK57ZXHRJS7MRD54KSPIBJAY/</link>
+      <description>農業機械大手のヤンマーが、ノルウェーの養殖設備大手のAKVA groupを約1,000億円で傘下に収めた。いけすを海中に沈める養殖手法やAIによる給餌支援など…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-WEIK57ZXHRJS7MRD54KSPIBJAY/</guid>
+      <pubDate>Thu, 17 Dec 2026 14:30:00 +0900</pubDate>
     </item>
     <item>
       <title>三菱自・新型「パジェロ」国内販売開始 世界有数ラリー「アフリカエコレース」に参戦</title>
@@ -294,6 +308,13 @@
       <description>三菱自動車は17日、約7年ぶりにスポーツタイプ多目的車（SUV）である新型「パジェロ」の国内販売を開始した。併せて、2027年1月24日から開催される世界有数…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261217-GI2GLDBXEZK5DKRHGCLKFDYOUU/</guid>
       <pubDate>Thu, 17 Dec 2026 16:39:54 +0900</pubDate>
+    </item>
+    <item>
+      <title>中国が日台の包括的経済枠組みに「断固反対」 反発し日本に抗議 「台湾問題で挑発するな」</title>
+      <link>https://www.sankei.com/article/20261217-B7AMJDMG7ZOE7FIQFEKCN4AFO4/</link>
+      <description>【北京＝三塚聖平】中国外務省の郭嘉昆報道官は17日の記者会見で、日本と台湾の窓口機関が包括的経済枠組みの取り決めに署名したことに対し、「断固とした反対」を表明…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261217-B7AMJDMG7ZOE7FIQFEKCN4AFO4/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:28:09 +0900</pubDate>
     </item>
     <item>
       <title>NY円、161円台前半付ける 日銀の利上げ見込まれ、円を買い戻す動き強まる</title>
@@ -317,13 +338,6 @@
       <pubDate>Fri, 18 Dec 2026 06:59:46 +0900</pubDate>
     </item>
     <item>
-      <title>＜モーロクらんらん＞（187）老いて軽く</title>
-      <link>https://www.sankei.com/article/20261218-AI3SM4VW35MQTFH5M66ODGBXGA/</link>
-      <description>年をとるといろんなものが軽くなる。役職とか地位が軽くなるし、働く場も減って収入も減少する。知己も多くが他界して乏しくなる。存在感が薄く軽くなるのだ。食べる量も…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261218-AI3SM4VW35MQTFH5M66ODGBXGA/</guid>
-      <pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>マイルス・デイビスとジョン・コルトレーンの生誕100年に感じた年輪の重み ポトマック通信</title>
       <link>https://www.sankei.com/article/20261218-HSBLHJSCD5JBLIZLAPCPKQIXXY/</link>
       <description>今年はジャズの節目だ。マイルス・デイビスとジョン・コルトレーンが生まれてから100年になった。</description>
@@ -338,25 +352,18 @@
       <pubDate>Fri, 18 Dec 2026 07:40:21 +0900</pubDate>
     </item>
     <item>
-      <title>チベット 60年以上の発展で経済・社会大きく変化 在日中国大使館が産経新聞に寄稿</title>
-      <link>https://www.sankei.com/article/20261218-LK3SXMFKP5OJRLQLLYANOSW5GA/</link>
-      <description>在日中国大使館は17日までに産経新聞に寄稿し、中国南西部チベットを1951年に「平和解放」してから今年で75年となったとして西蔵（チベット）政策を一問一答形式…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261218-LK3SXMFKP5OJRLQLLYANOSW5GA/</guid>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>金正恩氏が太陽宮殿訪問 正日氏死去から15年</title>
-      <link>https://www.sankei.com/article/20261218-AMCOR63KAZNL7MIW26MHNG7U2Y/</link>
-      <description>北朝鮮の2代目最高指導者、金正日総書記の死去から15年に当たる17日、金正恩朝鮮労働党総書記が党幹部らと平壌の錦繡山太陽宮殿を訪れ、献花した。国営メディアが1…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261218-AMCOR63KAZNL7MIW26MHNG7U2Y/</guid>
-      <pubDate>Fri, 18 Dec 2026 09:17:18 +0900</pubDate>
-    </item>
-    <item>
       <title>11月全国物価2.6％上昇 伸び率拡大、家計圧迫</title>
       <link>https://www.sankei.com/article/20261218-VOX7TQZSSZJJDJBP2C7SEU4IHE/</link>
       <description>総務省が18日発表した11月の全国消費者物価指数（2025年＝100）は、値動きの大きい生鮮食品を除く総合指数が前年同月比2.6％上昇し、103.7だった。伸…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261218-VOX7TQZSSZJJDJBP2C7SEU4IHE/</guid>
       <pubDate>Fri, 18 Dec 2026 09:19:25 +0900</pubDate>
+    </item>
+    <item>
+      <title>秋田市で除染土再利用へ 都外では仙台市、さいたま市に続き3例目、国の出先機関</title>
+      <link>https://www.sankei.com/article/20261218-JXLIMN7WKZLJJBRRNAIKWT23IQ/</link>
+      <description>環境省は18日、東京電力福島第1原発事故に伴って福島県内の除染で出た土を、秋田市にある国の出先機関で再利用すると発表した。除染土は東京都内の首相官邸や中央省庁…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261218-JXLIMN7WKZLJJBRRNAIKWT23IQ/</guid>
+      <pubDate>Fri, 18 Dec 2026 10:32:20 +0900</pubDate>
     </item>
     <item>
       <title>米国の移民、72年ぶりに流出超過 トランプ政権の強硬政策影響、人口増加率は過去最低</title>
@@ -429,18 +436,11 @@
       <pubDate>Fri, 18 Dec 2026 14:30:00 +0900</pubDate>
     </item>
     <item>
-      <title>ソニー生命新たに不正授受、被害額2億3850万円に 親会社に補償委員会設置へ</title>
-      <link>https://www.sankei.com/article/20261218-R7K5Z66KGRKXZMQF37GSC7TBYY/</link>
-      <description>ソニー生命保険は18日、営業社員6人が在職中に顧客から計約5790万円を不適切に受け取っていた事案が新たに判明したと発表した。公表済みと合計した被害額は約2億…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261218-R7K5Z66KGRKXZMQF37GSC7TBYY/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:18:49 +0900</pubDate>
-    </item>
-    <item>
-      <title>サイバー攻撃中継点対策へ 機器を特定する調査権限拡大、総務省が取りまとめ案</title>
-      <link>https://www.sankei.com/article/20261218-FZUE7RZISVI7BI4FS6DRMVEOII/</link>
-      <description>総務省は18日、他人の端末を乗っ取ってサイバー攻撃の中継地点とする「踏み台」の対策強化に向けた取りまとめ案を公表した。通信事業者が踏み台にされた機器を特定する…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261218-FZUE7RZISVI7BI4FS6DRMVEOII/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:24:45 +0900</pubDate>
+      <title>整備新幹線3977億円 北陸新幹線の大阪延伸「着工調整費」は6億円計上</title>
+      <link>https://www.sankei.com/article/20261218-H27NV5N6GNMFFKHEBU4HUUFXCI/</link>
+      <description>政府は整備新幹線の建設費として、令和9年度に自治体負担などを含む事業費ベースで3977億円を投じる方針を固めた。このうち国費の配分は804億円とする方向。北陸…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261218-H27NV5N6GNMFFKHEBU4HUUFXCI/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:12:21 +0900</pubDate>
     </item>
     <item>
       <title>日韓製車部品の優遇で調整、2030年までに EU加盟国に提示 EVは対象外</title>
@@ -464,18 +464,11 @@
       <pubDate>Fri, 18 Dec 2026 17:16:41 +0900</pubDate>
     </item>
     <item>
-      <title>懇親会で女性職員に性行為示すしぐさ、幹部職員をセクハラで減給 福井・敦賀海上保安部</title>
-      <link>https://www.sankei.com/article/20261218-F2TBTHVMGNIVXMKS2UJM37H47Y/</link>
-      <description>福井県の敦賀海上保安部は18日、女性職員に性的な言動をするなどセクハラ行為をしたとして、50代の男性幹部職員を減給5分の1（4カ月）の懲戒処分とした。</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261218-F2TBTHVMGNIVXMKS2UJM37H47Y/</guid>
-      <pubDate>Fri, 18 Dec 2026 17:22:31 +0900</pubDate>
-    </item>
-    <item>
-      <title>新米11月卸値43％下落 在庫過多で低調取引続く 11月として過去2番目の低水準</title>
-      <link>https://www.sankei.com/article/20261218-C5JGE5MQRVNLRNDWK7P5USYXEM/</link>
-      <description>農林水産省は18日、農業協同組合（JA）などの集荷業者と卸売業者が新米である2026年産を売買した11月の「相対取引価格」が、全銘柄平均で玄米60キロ当たり2…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261218-C5JGE5MQRVNLRNDWK7P5USYXEM/</guid>
-      <pubDate>Fri, 18 Dec 2026 17:34:34 +0900</pubDate>
+      <title>ENEOSホールディングスが社名変更、「ENEOS」に 来年6月、子会社も</title>
+      <link>https://www.sankei.com/article/20261218-NWYZ5KCOXFO5VB5YLUC6TC2MIM/</link>
+      <description>ENEOS（エネオス）ホールディングスは18日、2027年6月から社名を「ENEOS」に変更すると発表した。石油製品の精製や販売を担う子会社のENEOSは、4…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261218-NWYZ5KCOXFO5VB5YLUC6TC2MIM/</guid>
+      <pubDate>Fri, 18 Dec 2026 17:55:52 +0900</pubDate>
     </item>
     <item>
       <title>EU「欧州製EV」優遇法案 「日本外し」の陰で探る対中貿易摩擦の落としどころ</title>
@@ -492,20 +485,6 @@
       <pubDate>Fri, 18 Dec 2026 18:30:30 +0900</pubDate>
     </item>
     <item>
-      <title>コメ5キロ2734円、前週比30円高 4週ぶり値上がりも、長期の下落傾向には変化なく</title>
-      <link>https://www.sankei.com/article/20261218-3FHAYAFPN5LAVJ7XT5BOABTJMM/</link>
-      <description>農林水産省は18日、全国約千店舗のスーパーで7～13日に販売したコメ5キロの平均価格が、前週に比べ30円高い2734円だったと発表した。値上がりは4週ぶり。銘…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261218-3FHAYAFPN5LAVJ7XT5BOABTJMM/</guid>
-      <pubDate>Fri, 18 Dec 2026 18:31:56 +0900</pubDate>
-    </item>
-    <item>
-      <title>「減税先行、財源確保は後回し続く」 是枝俊悟大和総研主任研究員 令和9年度税制改正</title>
-      <link>https://www.sankei.com/article/20261218-JGBFT25TNFODJHVS7WDODTRGZI/</link>
-      <description>自民党と日本維新の会が18日決定した令和9年度与党税制改正大綱について、大和総研の是枝俊悟主任研究員は、減税先行で財源確保は後回しが続いていると厳しく指摘した…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261218-JGBFT25TNFODJHVS7WDODTRGZI/</guid>
-      <pubDate>Fri, 18 Dec 2026 18:40:44 +0900</pubDate>
-    </item>
-    <item>
       <title>「トランプ氏が意識したら…」米要求に届かぬ防衛費 安保3文書きっかけに対日姿勢変化も</title>
       <link>https://www.sankei.com/article/20261218-AP7O4WYCGVMGDDX42XZLE6RUTU/</link>
       <description>トランプ米政権は、高市早苗政権が18日に安全保障関連3文書を閣議決定したことを受け、米軍と自衛隊の相互運用性向上に向けた連携強化をさらに加速させるとみられる。…</description>
@@ -520,32 +499,18 @@
       <pubDate>Fri, 18 Dec 2026 18:49:13 +0900</pubDate>
     </item>
     <item>
+      <title>全トヨタ労連がベア目標1万5000円、7年ぶりの具体数値 2.5％プラスα</title>
+      <link>https://www.sankei.com/article/20261218-3UXJ3WT5PJKYLNHFUBYTB4T5RU/</link>
+      <description>トヨタ自動車グループの労働組合でつくる全トヨタ労働組合連合会が、2027年春闘で、ベースアップ（ベア）相当分に関する加盟労組の要求目標を7年ぶりに具体的に掲げ…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261218-3UXJ3WT5PJKYLNHFUBYTB4T5RU/</guid>
+      <pubDate>Fri, 18 Dec 2026 19:01:02 +0900</pubDate>
+    </item>
+    <item>
       <title>中朝の11月貿易総額は4％増 伸び率が前月から縮小 新たな自動車橋の開通効果は限定的</title>
       <link>https://www.sankei.com/article/20261218-GD55UWJ3VRI5FOCQACFUFMPS5Q/</link>
       <description>【北京＝三塚聖平】中国税関総署が18日に公表した北朝鮮との貿易統計（ドル建て）によると、11月の輸出と輸入を合わせた貿易総額は2億9149万ドル（約470億円…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261218-GD55UWJ3VRI5FOCQACFUFMPS5Q/</guid>
       <pubDate>Fri, 18 Dec 2026 19:42:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>データセンター誘致注力 東北電「立地に強み」 拡大する再エネや冷涼な気候、適した特性</title>
-      <link>https://www.sankei.com/article/20261218-JEB3ACSUMNJIZOLVAD5KGQQVXE/</link>
-      <description>東北電力の石山一弘社長は18日、東京都内で記者会見し、データセンターを積極的に誘致する考えを表明した。拡大する再生可能エネルギーや冷涼な気候といった特性を挙げ…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261218-JEB3ACSUMNJIZOLVAD5KGQQVXE/</guid>
-      <pubDate>Fri, 18 Dec 2026 20:05:11 +0900</pubDate>
-    </item>
-    <item>
-      <title>フェリー活用や道路4車線化の必要性訴え 「道路技術勉強会」第50回シンポジウム</title>
-      <link>https://www.sankei.com/article/20261218-XPB7XZPJYBJ43GCHONUGU435LM/</link>
-      <description>未来社会のインフラを考えるシンポジウム「南海経済軸とはなにか～関西・四国・九州を貫く南海経済軸はなぜ必要か～」が18日、大阪市中央区のドーンセンターで開催され…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261218-XPB7XZPJYBJ43GCHONUGU435LM/</guid>
-      <pubDate>Fri, 18 Dec 2026 20:06:06 +0900</pubDate>
-    </item>
-    <item>
-      <title>中小向け税優遇を縮小 地方税は格差是正 9年度与党税制改正大綱が決定</title>
-      <link>https://www.sankei.com/article/20261218-YWT2LITN4FO2PC22D6RTZLBCJM/</link>
-      <description>自民、日本維新の会の両党は18日、令和9年度与党税制改正大綱を決定した。一定の賃上げをした中小企業の税負担を減らす「賃上げ促進税制」などの優遇措置は縮小して延…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261218-YWT2LITN4FO2PC22D6RTZLBCJM/</guid>
-      <pubDate>Fri, 18 Dec 2026 20:12:03 +0900</pubDate>
     </item>
     <item>
       <title>各国で広がるSNS年齢制限規制、欧州中心に動き顕著 オーストラリアでは初の制裁も</title>
@@ -555,11 +520,25 @@
       <pubDate>Fri, 18 Dec 2026 20:17:42 +0900</pubDate>
     </item>
     <item>
-      <title>植田総裁「インフレファイター」に徹するも円安進行 専門家「不用意な利上げ」には警告</title>
-      <link>https://www.sankei.com/article/20261218-R5I5XDW3BVO2VJXOKK4G5WN5VE/</link>
-      <description>日銀が18日、今年3回の利上げを決断した背景には、急激なインフレに対する強い警戒感がある。円安進行など3つの物価押し上げ要素が、日銀の政策判断に与える影響力を…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261218-R5I5XDW3BVO2VJXOKK4G5WN5VE/</guid>
-      <pubDate>Fri, 18 Dec 2026 20:20:39 +0900</pubDate>
+      <title>長谷川唯ら所属のマンチェスターCはベンフィカと対戦 サッカー女子欧州CLプレーオフ</title>
+      <link>https://www.sankei.com/article/20261218-GCNDBZCYPFNEZHJL2RYZ2FT43A/</link>
+      <description>サッカー女子の欧州チャンピオンズリーグ（CL）のプレーオフ（PO）と準々決勝以降の組み合わせ抽選が18日、スイスのニヨンで行われ、長谷川唯らのマンチェスター・…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261218-GCNDBZCYPFNEZHJL2RYZ2FT43A/</guid>
+      <pubDate>Fri, 18 Dec 2026 22:58:26 +0900</pubDate>
+    </item>
+    <item>
+      <title>「高市首相の取り組みを支持」 米当局者、安保3文書を評価、日米同盟の近代化を強調</title>
+      <link>https://www.sankei.com/article/20261218-4UJHXEDTUJKRHFW733V27GJTCE/</link>
+      <description>【ワシントン＝杉本康士】米当局者は18日、日本政府が閣議決定した新たな国家安全保障戦略など安保関連3文書について「私たちは高市首相の侵略抑止に向けた取り組みを…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261218-4UJHXEDTUJKRHFW733V27GJTCE/</guid>
+      <pubDate>Fri, 18 Dec 2026 23:45:08 +0900</pubDate>
+    </item>
+    <item>
+      <title>後発地震情報、3回目の発表「特別な備えを」 北海道震度5強地震、M7.4に更新</title>
+      <link>https://www.sankei.com/article/20261219-5C7ERGRC5NMIBLYDCZ3P3N2PYY/</link>
+      <description>気象庁と防災庁が19日未明、北海道・三陸沖後発地震注意情報に関して記者会見を開き、大規模地震発生の可能性が平常時より高まっているとして、対象地域では1週間、す…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261219-5C7ERGRC5NMIBLYDCZ3P3N2PYY/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:18:56 +0900</pubDate>
     </item>
   </channel>
 </rss>
