@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:40:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:30:28 +0000</lastBuildDate>
     <item>
       <title>「ふくのわプロジェクト」で繋ぐ支援の輪 衣類が変えるパラスポーツの未来 衣類を寄付してパラスポーツを応援しよう！</title>
       <link>https://www.sankei.com/article/20260407-TWVW43Z2BNAHLIGSULJSRHWT5Y/</link>
@@ -16,11 +16,32 @@
       <pubDate>Tue, 07 Apr 2026 11:10:05 +0900</pubDate>
     </item>
     <item>
+      <title>伸びやかで流麗なデザイン、新しいホンダ「アコード」登場 初代誕生から50周年 GQ新着カー</title>
+      <link>https://www.sankei.com/article/20260803-LKCISPSYE5J7LDXN6PH532OSPM/</link>
+      <description>7月31日、ホンダは、一部改良を施した新しい「アコード」を発表した。アコードは1976年の初代誕生から2026年で50周年を迎えた。現行の11代目モデルは、初…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20260803-LKCISPSYE5J7LDXN6PH532OSPM/</guid>
+      <pubDate>Mon, 03 Aug 2026 16:30:00 +0900</pubDate>
+    </item>
+    <item>
       <title>新型フォルクスワーゲン「アマロック」登場 力強い顔つき、スポーツカー並みの加速力 GQ新着カー</title>
       <link>https://www.sankei.com/article/20260827-IYWNDL3TRVLOLJONAQZM4FZBSI/</link>
       <description>次代を切り拓くフォルクスワーゲン最強の野性が目覚める！</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20260827-IYWNDL3TRVLOLJONAQZM4FZBSI/</guid>
       <pubDate>Thu, 27 Aug 2026 15:50:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>コーヒーは健康と長寿に効果的？ 適量やタイミング、焙煎による違いを専門家が解説</title>
+      <link>https://www.sankei.com/article/20260914-NCHZXQIFFRNONN5KHCBIDRM24E/</link>
+      <description>コーヒーを飲むことが脳と体の健康向上につながることが研究で示されている。その効果を最大限に引き出すための適量から焙煎方法、淹れ方までを専門家が教えてくれた。 …</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20260914-NCHZXQIFFRNONN5KHCBIDRM24E/</guid>
+      <pubDate>Mon, 14 Sep 2026 15:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>新型シボレー「シルバラードHD」 8.3リッターV8ターボディーゼルエンジン搭載 GQ新着カー</title>
+      <link>https://www.sankei.com/article/20260925-IO5UN4B7TBPBFAONWYHTUYWTAE/</link>
+      <description>シボレーは2027年モデルとなる新型「シルバラードHD」および兄弟車の「GMCシエラHD」に向け、新しいディーゼルエンジンを発表した。 新たに搭載されたのは、長年にわたりピックアップトラックファンから支持されてきた6.6リッターの「L5P」型デュラマックスディーゼルに代わり、今回新たに設定されたのは大排気量をもつ8.3リッターV8ターボディーゼルエンジンだ。 車両全体のハードウェア面においても、新世代のエンジンパワーを制御するための改良が施されている。 正確な価格や各トリムの詳細については、発売日が近づくにつれてメーカーから改めて公式にアナウンスされる見通しだ。</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20260925-IO5UN4B7TBPBFAONWYHTUYWTAE/</guid>
+      <pubDate>Fri, 25 Sep 2026 15:40:00 +0900</pubDate>
     </item>
     <item>
       <title>来年2月神戸開催「大ゴッホ展 アルルの跳ね橋」 10月1日午前10時から前売り券発売</title>
@@ -37,6 +58,13 @@
       <pubDate>Tue, 06 Oct 2026 12:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>スポーツカーへの不屈の情熱──新型日産フェアレディZ NISMO（AT）試乗記</title>
+      <link>https://www.sankei.com/article/20261012-PD37FGI22FNCXLAYCD4H2MNZKY/</link>
+      <description>一部改良を受けた新しい日産「フェアレディZ NISMO（AT）」は魅力的なスポーツカーだった！ 『GQ JAPAN』ライフスタイルエディターのイナガキがリポー…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261012-PD37FGI22FNCXLAYCD4H2MNZKY/</guid>
+      <pubDate>Mon, 12 Oct 2026 14:30:00 +0900</pubDate>
+    </item>
+    <item>
       <title>新型ランチア・ガンマ登場！ イタリアのリビングルームのような心地よさ GQ新着カー</title>
       <link>https://www.sankei.com/article/20261017-3P2EA7WGEZIT5BBPXRMNLFR2NY/</link>
       <description>HFインテグラーレも設定へ！新型ランチア・ガンマの特徴</description>
@@ -51,18 +79,11 @@
       <pubDate>Sat, 24 Oct 2026 14:30:00 +0900</pubDate>
     </item>
     <item>
-      <title>行方不明だった大阪市の男子中学生を保護、東大阪市内の公園で発見 けがなし</title>
-      <link>https://www.sankei.com/article/20261024-ZP2SPDU43VP4JAGXCA4NJMZWHY/</link>
-      <description>大阪府警生野署は24日、自宅を14日朝に出たまま行方不明となっていた大阪市生野区の男子中学生（14）について、同府東大阪市内の公園に1人でいるところを警察官が…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261024-ZP2SPDU43VP4JAGXCA4NJMZWHY/</guid>
-      <pubDate>Sat, 24 Oct 2026 16:10:52 +0900</pubDate>
-    </item>
-    <item>
-      <title>香港で日本の元AV女優が病院搬送、仕事中にけいれん 客に薬物入り飲み物飲まされたか</title>
-      <link>https://www.sankei.com/article/20261101-GQGDOS5WNBLIZIP22Y753QU7BA/</link>
-      <description>香港メディア「香港01」は1日、日本の元アダルトビデオ（AV）女優で現在DJとして活動する浜崎真緒さんが、香港の繁華街チムサチョイ（尖沙咀）で仕事中にけいれん…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261101-GQGDOS5WNBLIZIP22Y753QU7BA/</guid>
-      <pubDate>Sun, 01 Nov 2026 18:38:34 +0900</pubDate>
+      <title>中井亜美が逆転V2、トリプルアクセル決める フィギュアGP仏大会 青木祐奈は4位</title>
+      <link>https://www.sankei.com/article/20261025-ANPCEW65W5PLLJWO5M75SXAIVY/</link>
+      <description>フィギュアスケートのグランプリ（GP）シリーズ第1戦、フランス大会第2日は24日、アンジェで行われ、女子はミラノ・コルティナ冬季五輪銅メダルでショートプログラ…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261025-ANPCEW65W5PLLJWO5M75SXAIVY/</guid>
+      <pubDate>Sun, 25 Oct 2026 08:04:17 +0900</pubDate>
     </item>
     <item>
       <title>北海道産の生大ズワイガニが驚きのお買い得価格！おいしくてお得なカニで贅沢な年末を</title>
@@ -79,18 +100,11 @@
       <pubDate>Fri, 06 Nov 2026 14:30:00 +0900</pubDate>
     </item>
     <item>
-      <title>「パフューム」のっちさんが結婚 所属事務所が発表、俳優の渋谷謙人さんと</title>
-      <link>https://www.sankei.com/article/20261108-CT4THFKIAVJZLIJNY7YOIL5REE/</link>
-      <description>3人組テクノポップユニット・Perfume（パフューム）のメンバー、のっちさん（38）が8日、所属事務所・アミューズの公式サイトを通じて、俳優の渋谷謙人さん（…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261108-CT4THFKIAVJZLIJNY7YOIL5REE/</guid>
-      <pubDate>Sun, 08 Nov 2026 12:17:53 +0900</pubDate>
-    </item>
-    <item>
-      <title>俳優の中田乃愛さん死去、23歳 テレビ東京「ウルトラマンテオ」に出演中</title>
-      <link>https://www.sankei.com/article/20261116-R2I2TUGJT5N77N6FYHRTRYHP6M/</link>
-      <description>俳優の中田乃愛さんが16日までに死去した。23歳。石川県出身。葬儀は近親者で行った。16年の第8回「東宝シンデレラ」オーディションでファイナリストに選ばれ、デ…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261116-R2I2TUGJT5N77N6FYHRTRYHP6M/</guid>
-      <pubDate>Mon, 16 Nov 2026 14:24:14 +0900</pubDate>
+      <title>「さわやか律子さん」の女子プロボーラー中山律子さん死去、84歳 女子プロ初の300点</title>
+      <link>https://www.sankei.com/article/20261107-DEBT7YNHW5O4PDX7TKBYKSOF2A/</link>
+      <description>1960年代後半から70年代にかけてのボウリングブームを象徴する存在で、日本プロボウリング協会会長も務めた中山律子（なかやま・りつこ）さんが7日、死去した。8…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261107-DEBT7YNHW5O4PDX7TKBYKSOF2A/</guid>
+      <pubDate>Sat, 07 Nov 2026 16:55:41 +0900</pubDate>
     </item>
     <item>
       <title>遂に6MTの新型スバル「WRX STI Sport R」が登場 待望のカタログモデル GQ新着カー</title>
@@ -114,18 +128,11 @@
       <pubDate>Fri, 20 Nov 2026 14:30:00 +0900</pubDate>
     </item>
     <item>
-      <title>巨人の坂本勇人内野手、田中将大投手は減額で更改 ともに単年契約で21年目の来季へ</title>
-      <link>https://www.sankei.com/article/20261120-FNRL3JDZYZMVREYLRV2EAJU4DE/</link>
-      <description>巨人の坂本勇人内野手が20日、東京都内の球団事務所で契約交渉し、5000万円減の年俸2億5000万円で単年契約を結んだ。プロ20年目の今季は打率1割7分5厘、…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261120-FNRL3JDZYZMVREYLRV2EAJU4DE/</guid>
-      <pubDate>Fri, 20 Nov 2026 18:49:35 +0900</pubDate>
-    </item>
-    <item>
-      <title>高橋一生さん降板舞台、代役に北村有起哉さん</title>
-      <link>https://www.sankei.com/article/20261123-JVY2CUNESBLTLHA5D6HLEEFBJA/</link>
-      <description>俳優の高橋一生さん（45）が、公演中に手を開放骨折して降板した舞台「THE BEE」（東京・本多劇場）について、主催する「NODA・MAP」は23日、俳優の北…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261123-JVY2CUNESBLTLHA5D6HLEEFBJA/</guid>
-      <pubDate>Mon, 23 Nov 2026 14:18:14 +0900</pubDate>
+      <title>「ガチ法治主義」の日本で入国拒否 韓国元法相は自分の手続きミスを棚上げ ソウルからヨボセヨ</title>
+      <link>https://www.sankei.com/article/20261121-YMX556WMWRJDFPMKX47MTNSJ5M/</link>
+      <description>タレント学者出身で左派系の人気政治家が日本入国を拒否されたと話題になっている。日本の入管難民法では1年以上の拘禁刑に処せられた外国人はビザ（査証）なし入国はで…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261121-YMX556WMWRJDFPMKX47MTNSJ5M/</guid>
+      <pubDate>Sat, 21 Nov 2026 07:00:00 +0900</pubDate>
     </item>
     <item>
       <title>スイスが北朝鮮団体に制裁 ウクライナから子供連れ去り、金与正氏が反発・対抗措置</title>
@@ -149,25 +156,11 @@
       <pubDate>Fri, 27 Nov 2026 11:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>イタリアのメローニ首相がウクライナのゼレンスキー大統領に苦言 リビアでの露軍艦攻撃で</title>
-      <link>https://www.sankei.com/article/20261128-WHCDTA4ZKJIBVO4UZ26X7Z7VZU/</link>
-      <description>イタリアのメローニ首相は27日、ウクライナのゼレンスキー大統領と電話会談し、同国がリビアの海軍基地でロシア軍艦を攻撃したことについて、リビアの主権を侵害し、地…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261128-WHCDTA4ZKJIBVO4UZ26X7Z7VZU/</guid>
-      <pubDate>Sat, 28 Nov 2026 10:55:13 +0900</pubDate>
-    </item>
-    <item>
-      <title>広島戦力外の矢野雅哉、複数オファー明かす「韓国かNPBか台湾か」</title>
-      <link>https://www.sankei.com/article/20261130-THTJ6WOP7FLMDCMLHHMIZBD53I/</link>
-      <description>「ゾンビたばこ」と呼ばれる指定薬物を巡る騒動があり、広島を今季限りで戦力外となった矢野が30日、国内外の複数のチームからオファーがあったと明かし「韓国かNPB…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261130-THTJ6WOP7FLMDCMLHHMIZBD53I/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:26:30 +0900</pubDate>
-    </item>
-    <item>
-      <title>ロッキーズからFAの菅野智之「やるべき場所でしっかり投げられれば」</title>
-      <link>https://www.sankei.com/article/20261130-SJZGPV736ZMUZEAIFRH4ZEZPGM/</link>
-      <description>米大リーグ、ロッキーズからフリーエージェント（FA）になった菅野智之が30日、相模原市内で取材に応じ「野球を続けることには変わりない。与えられる場所でしっかり…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261130-SJZGPV736ZMUZEAIFRH4ZEZPGM/</guid>
-      <pubDate>Mon, 30 Nov 2026 17:11:26 +0900</pubDate>
+      <title>乾燥・のどの不快感に、いつでもどこでも直接アプローチ。毎日の新習慣「Medi Labo（メディラボ） のどらくミスト」</title>
+      <link>https://www.sankei.com/article/20261127-6YQHIG6E4RDG5KNYYNGNKGNUOM/</link>
+      <description>空気の乾燥が気になる季節や、一年中稼働するエアコンの風、仕事や会話での声の使いすぎなど、私たちののどは日常的に過酷な乾燥環境にさらされています。朝起きたときの…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261127-6YQHIG6E4RDG5KNYYNGNKGNUOM/</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
     </item>
     <item>
       <title>「Ignite on Tour Japan On-demand」世界有数のサイバーセキュリティカンファレンスをオンデマンド配信中</title>
@@ -182,41 +175,6 @@
       <description>産経新聞社は、オンラインセミナー「経理DX徹底ガイド2027： AI時代の『経費精算・請求書システム』選定法」を2027年1月19日（火）12時からオンライン…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261201-V3O5XRZEXJA6RCDFGXOFSVV3JU/</guid>
       <pubDate>Tue, 01 Dec 2026 17:47:24 +0900</pubDate>
-    </item>
-    <item>
-      <title>寒い冬をピンポイントで快適に！「使う場所・シーン特化型」おすすめ暖房器具</title>
-      <link>https://www.sankei.com/article/20261202-FDXFKU6UUBB4FM3VT7CA7EX75A/</link>
-      <description>エアコンだけでは足元が冷える、脱衣所やキッチンが寒い、寝室の乾燥や運転音が気になる……。そんな冬の「ちょっとここだけ暖めたい！」というお悩みは、使う場所や目的…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261202-FDXFKU6UUBB4FM3VT7CA7EX75A/</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>西武の43歳中村剛が契約更改 来季はプロ26年目の最年長「野球がうまくなりたい」</title>
-      <link>https://www.sankei.com/article/20261202-3OBZHFOS2VJZHCFONSHHVYVL5A/</link>
-      <description>来季でプロ26年目を迎える西武の中村剛也内野手が2日、埼玉県所沢市の球団事務所で契約更改交渉に臨み、サインした。年俸の具体額は明かさなかったが、減額提示とみら…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261202-3OBZHFOS2VJZHCFONSHHVYVL5A/</guid>
-      <pubDate>Wed, 02 Dec 2026 14:37:52 +0900</pubDate>
-    </item>
-    <item>
-      <title>トランプ氏「ジョン・ウェイン空港」改称に待った 「100％反対、相応の措置講ずる」</title>
-      <link>https://www.sankei.com/article/20261203-3DBM4QTUXFKURJ5GEDKEQ2RBVE/</link>
-      <description>【ワシントン＝杉本康士】トランプ米大統領は2日、西部カリフォルニア州の空港の名称変更について「連邦政府はこの動きに100％反対し、相応の措置を講ずる」とSNS…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261203-3DBM4QTUXFKURJ5GEDKEQ2RBVE/</guid>
-      <pubDate>Thu, 03 Dec 2026 07:32:35 +0900</pubDate>
-    </item>
-    <item>
-      <title>トランプ政権が日本のパトリオットの増産を拒否 米報道、米国内の生産ラインに影響懸念か</title>
-      <link>https://www.sankei.com/article/20261207-DT7MFVHQG5K3DF6JSONWNFVQLI/</link>
-      <description>【ワシントン＝杉本康士】米ブルームバーグ通信は6日、トランプ米政権が日本国内での地対空誘導弾パトリオット（PAC3）増産を求めた日本政府の要請を拒否していると…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261207-DT7MFVHQG5K3DF6JSONWNFVQLI/</guid>
-      <pubDate>Mon, 07 Dec 2026 11:17:20 +0900</pubDate>
-    </item>
-    <item>
-      <title>中国外務省、馬喰町駅突き落とし事件で「遺憾の意」 「反日教育は存在しない」と反発も</title>
-      <link>https://www.sankei.com/article/20261207-FK5USZMEOZIL7JI2FZBECYVNRI/</link>
-      <description>【北京＝三塚聖平】中国外務省の毛寧報道官は7日の記者会見で、東京のJR馬喰町駅のホームで女子大生が中国人留学生に突き落とされて死亡した事件に関し、「誰もが見た…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261207-FK5USZMEOZIL7JI2FZBECYVNRI/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:55:25 +0900</pubDate>
     </item>
     <item>
       <title>「2027年版」航空新聞社 航空カレンダー全5種ラインナップ紹介 世界の軍用機・旅客機から航空自衛隊まで</title>
@@ -261,11 +219,25 @@
       <pubDate>Mon, 14 Dec 2026 11:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>巨人・松井監督来訪に感銘、横浜・織田翔希は「表情も健やか」 同席の村田浩明監督明かす</title>
+      <link>https://www.sankei.com/article/20261214-DVCDLMSO3JNHLFSNLI5W4X7MWQ/</link>
+      <description>巨人の松井秀喜新監督が14日、生活拠点を置く米国から緊急帰国し、ドラフト1位指名した神奈川・横浜高の織田翔希投手（18）と入団交渉を行った。約30分の面談に同…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261214-DVCDLMSO3JNHLFSNLI5W4X7MWQ/</guid>
+      <pubDate>Mon, 14 Dec 2026 13:23:04 +0900</pubDate>
+    </item>
+    <item>
       <title>工事不要で浴室暖房を“後付け” 冬のヒートショック対策にもなる「お風呂ヒーター」</title>
       <link>https://www.sankei.com/article/20261215-TTQHQC5YAZHP5PL6OEILI25TR4/</link>
       <description>温かいお風呂にゆったりと浸かってホッと一息。心も体もリフレッシュする至福の時間ですが、冬場の浴室はキンキンに冷え切っていて、湯船に浸かるまでがつらい、なんてお…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261215-TTQHQC5YAZHP5PL6OEILI25TR4/</guid>
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>トランプ氏は「怒れる鳥」 駐米英大使が英首相向けの機密文書で分析 米英関係に影響も</title>
+      <link>https://www.sankei.com/article/20261216-FZKPXABVGZJCFKA5OQ2NSQEPFY/</link>
+      <description>【ロンドン＝黒瀬悦成】英紙タイムズ（電子版）は15日、ターナー駐米英大使がバーナム英首相向けに作成した機密文書でトランプ米大統領に関し、11月の中間選挙での敗…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261216-FZKPXABVGZJCFKA5OQ2NSQEPFY/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:01:11 +0900</pubDate>
     </item>
     <item>
       <title>ヤンマーがノルウェーの養殖設備大手を約1000億円で買収 日本の水産業をどう変えるか</title>
@@ -317,13 +289,6 @@
       <pubDate>Mon, 21 Dec 2026 12:27:43 +0900</pubDate>
     </item>
     <item>
-      <title>陸自3尉死亡事件 国民・榛葉氏「与党からなぜ後ろから鉄砲玉を撃つのか」 小泉氏に理解</title>
-      <link>https://www.sankei.com/article/20261221-23F5GYTNABG57MZLMPCUVIWZQE/</link>
-      <description>陸上自衛隊の3等陸尉が長野県松本市の山中で私的「訓練」に参加後、死亡した事件で、国民民主党の榛葉賀津也幹事長は21日、小泉進次郎防衛相の対応に関し、「頑張って…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261221-23F5GYTNABG57MZLMPCUVIWZQE/</guid>
-      <pubDate>Mon, 21 Dec 2026 15:58:42 +0900</pubDate>
-    </item>
-    <item>
       <title>米プレステ購入者、トランプ関税の還付金還元訴訟で敗訴 米連邦地裁「訴える資格がない」</title>
       <link>https://www.sankei.com/article/20261222-N5C7J23PFVIUNCGHXORNQN6OYQ/</link>
       <description>ロイター通信は21日、トランプ米政権の「相互関税」などの還付金を巡り、「プレイステーション」の購入者がソニーグループのゲーム子会社に一部を支払うよう求めた訴訟…</description>
@@ -352,6 +317,20 @@
       <pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>トランプ氏「ホワイトハウスを拡張する」 米政府所有の赤十字社建物を自身の財団が取得</title>
+      <link>https://www.sankei.com/article/20261223-67BKHES5GJMIDP6TJYPPHTOKTY/</link>
+      <description>【ワシントン＝杉本康士】トランプ米大統領は22日、自身の記念図書館財団がホワイトハウスに隣接する米赤十字社の建物を取得する契約を結んだとSNSで発表した。ホワ…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261223-67BKHES5GJMIDP6TJYPPHTOKTY/</guid>
+      <pubDate>Wed, 23 Dec 2026 07:27:55 +0900</pubDate>
+    </item>
+    <item>
+      <title>北朝鮮、日本の長射程ミサイルの配備地域「重要な標的」 安保3文書改定を批判</title>
+      <link>https://www.sankei.com/article/20261223-JCIKL6KKAVJ6PFWIYHNZ4I4SOI/</link>
+      <description>北朝鮮の外務省報道官は、日本が安全保障関連3文書を改定したのは周辺地域の平和と安定への「重大な挑戦行為」に当たると批判した。日本が周辺国への先制攻撃能力を向上…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261223-JCIKL6KKAVJ6PFWIYHNZ4I4SOI/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:36:08 +0900</pubDate>
+    </item>
+    <item>
       <title>続・読者からの資料 戦争とメディアの深い関係 満韓あちらこちら＜97＞</title>
       <link>https://www.sankei.com/article/20261223-NQLDGPHZMZK4NOGDP7QN2FRE3U/</link>
       <description>前回（9日付）書いた70代の読者から届いた資料の続編である。「戦争」に関する資料が多かったことは書いた。</description>
@@ -359,11 +338,18 @@
       <pubDate>Wed, 23 Dec 2026 10:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>トランプ氏が米赤十字建物取得で「退任後に寄付」と言明 「腐敗した自己取引」と野党幹部</title>
-      <link>https://www.sankei.com/article/20261223-QOUCFH5REZKELCAKXWVAJENIY4/</link>
-      <description>【ワシントン＝杉本康士】トランプ米大統領は22日、自身の記念図書館財団がホワイトハウスに隣接する米赤十字社の建物を取得する契約を結んだとSNSで発表した。米フ…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261223-QOUCFH5REZKELCAKXWVAJENIY4/</guid>
-      <pubDate>Wed, 23 Dec 2026 10:06:36 +0900</pubDate>
+      <title>対中規制法案「様子みる」とトランプ氏 中国への先端半導体の流出阻止、署名は明言せず</title>
+      <link>https://www.sankei.com/article/20261223-TYE43UISEVLKTGYRYR5I4YV57M/</link>
+      <description>【ワシントン＝塩原永久】トランプ米大統領は22日、先端半導体の輸出管理強化法案に署名するかどうかに関し、「様子をみてみよう」と述べて明言しなかった。中国への半…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261223-TYE43UISEVLKTGYRYR5I4YV57M/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:02:14 +0900</pubDate>
+    </item>
+    <item>
+      <title>帝拳ジム新会長に村田諒太氏 ミドル級元世界王者</title>
+      <link>https://www.sankei.com/article/20261223-Q7QA53VUXRMW5EAFNNVWLDG64E/</link>
+      <description>ボクシングのミドル級元世界王者で2012年ロンドン五輪金メダリストの村田諒太氏（40）が23日、帝拳ジムの新会長に就任することを自身のSNSで明らかにした。本…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261223-Q7QA53VUXRMW5EAFNNVWLDG64E/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:51:13 +0900</pubDate>
     </item>
     <item>
       <title>年末年始の「おうち時間」を極上のぬくもりに。電気代を抑えながらとろける「あったかグッズ」</title>
@@ -399,6 +385,13 @@
       <description>眠れない夜は誰にだってある。たいていはその日の朝にゆっくり寝すぎたとか、夕方にエナジードリンクを飲んだとか、原因ははっきりしている。しかし、これといった理由も…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261223-A6KCEURESNNUTE66QYVQGZNJGU/</guid>
       <pubDate>Wed, 23 Dec 2026 14:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>日本の時間当たり労働生産性、韓国などに抜かれ過去最低の31位 賃上げ鈍く、物価は高騰</title>
+      <link>https://www.sankei.com/article/20261223-4SDWJMF4AZOOXHPCDHDGTVVDDQ/</link>
+      <description>日本生産性本部が23日に発表した2025年の労働生産性の国際比較によると、日本の1時間当たりの労働生産性は62.5ドル（購買力平価換算6072円）で、経済協力…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261223-4SDWJMF4AZOOXHPCDHDGTVVDDQ/</guid>
+      <pubDate>Wed, 23 Dec 2026 15:20:22 +0900</pubDate>
     </item>
     <item>
       <title>タイとの軍事衝突から1年 故郷を追われたカンボジア住民が「待機村」で帰還見えぬ生活</title>
@@ -490,6 +483,13 @@
       <description>東欧セルビアで10月の総選挙で勝利した新興勢力「学生リスト」は23日、新首相の候補として元中央銀行総裁のショシキッチ氏を選出した。地元メディアが伝えた。今後、…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261223-Z3LLKMT3HFNXXOW25JIOM3VLGA/</guid>
       <pubDate>Wed, 23 Dec 2026 20:53:48 +0900</pubDate>
+    </item>
+    <item>
+      <title>トヨタと日産、提携交渉へ エンジン、資本関係も視野 ホンダの判断焦点</title>
+      <link>https://www.sankei.com/article/20261223-F3VDOV4BIZJDZISXN6QZSD7QTM/</link>
+      <description>トヨタ自動車と日産自動車が、エンジン分野で提携交渉を始めることが23日、分かった。将来的には、日産がトヨタから資本を受け入れることも視野に入れる。日産は経営統…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261223-F3VDOV4BIZJDZISXN6QZSD7QTM/</guid>
+      <pubDate>Wed, 23 Dec 2026 22:41:34 +0900</pubDate>
     </item>
     <item>
       <title>領空侵犯の飛行体撃墜 フィンランド ロシアの関与指摘も</title>
