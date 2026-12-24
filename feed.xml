@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:44:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:48:58 +0000</lastBuildDate>
     <item>
       <title>「ふくのわプロジェクト」で繋ぐ支援の輪 衣類が変えるパラスポーツの未来 衣類を寄付してパラスポーツを応援しよう！</title>
       <link>https://www.sankei.com/article/20260407-TWVW43Z2BNAHLIGSULJSRHWT5Y/</link>
@@ -44,13 +44,6 @@
       <pubDate>Tue, 06 Oct 2026 12:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>スポーツカーへの不屈の情熱──新型日産フェアレディZ NISMO（AT）試乗記</title>
-      <link>https://www.sankei.com/article/20261012-PD37FGI22FNCXLAYCD4H2MNZKY/</link>
-      <description>一部改良を受けた新しい日産「フェアレディZ NISMO（AT）」は魅力的なスポーツカーだった！ 『GQ JAPAN』ライフスタイルエディターのイナガキがリポー…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261012-PD37FGI22FNCXLAYCD4H2MNZKY/</guid>
-      <pubDate>Mon, 12 Oct 2026 14:30:00 +0900</pubDate>
-    </item>
-    <item>
       <title>新型ランチア・ガンマ登場！ イタリアのリビングルームのような心地よさ GQ新着カー</title>
       <link>https://www.sankei.com/article/20261017-3P2EA7WGEZIT5BBPXRMNLFR2NY/</link>
       <description>HFインテグラーレも設定へ！新型ランチア・ガンマの特徴</description>
@@ -65,11 +58,11 @@
       <pubDate>Sat, 24 Oct 2026 14:30:00 +0900</pubDate>
     </item>
     <item>
-      <title>【動画】炎鵬「太陽のような存在。元気もらえる」 8月に結婚した美希さんと会見で笑顔</title>
-      <link>https://www.sankei.com/article/20261026-DMSMXD54RJLZBK3Y4JTBLWB2PE/</link>
-      <description>大相撲の元幕内で東十両10枚目の炎鵬（32）＝本名中村友哉、石川県出身、伊勢ケ浜部屋＝が26日、福岡県太宰府市で美希さん（33）＝旧姓林＝と結婚の記者会見を開…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261026-DMSMXD54RJLZBK3Y4JTBLWB2PE/</guid>
-      <pubDate>Mon, 26 Oct 2026 19:44:19 +0900</pubDate>
+      <title>香港で日本の元AV女優が病院搬送、仕事中にけいれん 客に薬物入り飲み物飲まされたか</title>
+      <link>https://www.sankei.com/article/20261101-GQGDOS5WNBLIZIP22Y753QU7BA/</link>
+      <description>香港メディア「香港01」は1日、日本の元アダルトビデオ（AV）女優で現在DJとして活動する浜崎真緒さんが、香港の繁華街チムサチョイ（尖沙咀）で仕事中にけいれん…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261101-GQGDOS5WNBLIZIP22Y753QU7BA/</guid>
+      <pubDate>Sun, 01 Nov 2026 18:38:34 +0900</pubDate>
     </item>
     <item>
       <title>北海道産の生大ズワイガニが驚きのお買い得価格！おいしくてお得なカニで贅沢な年末を</title>
@@ -100,6 +93,13 @@
       <pubDate>Sun, 08 Nov 2026 12:17:53 +0900</pubDate>
     </item>
     <item>
+      <title>ボビー・オロゴン被告、女性への不同意性交罪、間違い「ありません」 初公判で内容認める</title>
+      <link>https://www.sankei.com/article/20261113-OQ5UKY2XC5O3NMUEE4HKFULKQU/</link>
+      <description>千葉県内の住宅で女性に性的暴行を加えたとして、不同意性交などの罪に問われた会社役員、ボビー・オロゴンこと近田ボビー被告（60）は13日、千葉地裁（日野浩一郎裁…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261113-OQ5UKY2XC5O3NMUEE4HKFULKQU/</guid>
+      <pubDate>Fri, 13 Nov 2026 16:45:17 +0900</pubDate>
+    </item>
+    <item>
       <title>「なんで死刑じゃないんだよ」閉廷直後叫ぶ 娘殺害の車いすユーチューバーに拘禁8年判決</title>
       <link>https://www.sankei.com/article/20261113-DZUMP32T5BPP7BYQFH7WBUFNAM/</link>
       <description>生後3カ月の娘を包丁で切り付けて殺害したとして、殺人の罪に問われた無職、内藤沙月被告（29）の裁判員裁判の判決公判が13日、東京地裁で開かれ、宮田祥次裁判長は…</description>
@@ -114,25 +114,11 @@
       <pubDate>Mon, 16 Nov 2026 14:24:14 +0900</pubDate>
     </item>
     <item>
-      <title>ロシア軍用機アントノフ12が墜落、19人死亡 西シベリア・ケメロボ州</title>
-      <link>https://www.sankei.com/article/20261118-Z2ZCYTHBKJJ6JGIJ5MX5XHS3AI/</link>
-      <description>ロシア国防省は17日、西シベリアのケメロボ州で同日、ロシア軍の輸送機アントノフ12が墜落し、搭乗していた19人全員が死亡したと発表した。タス通信が伝えた。</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261118-Z2ZCYTHBKJJ6JGIJ5MX5XHS3AI/</guid>
-      <pubDate>Wed, 18 Nov 2026 09:06:39 +0900</pubDate>
-    </item>
-    <item>
       <title>遂に6MTの新型スバル「WRX STI Sport R」が登場 待望のカタログモデル GQ新着カー</title>
       <link>https://www.sankei.com/article/20261118-T57BLJD6RNJNVIA3KQVXCS4OKU/</link>
       <description>待望の6速MTカタログモデル誕生！ スバルは2026年11月14日、6速マニュアルトランスミッション（6MT）を搭載した新型「WRX STI Sport R」…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261118-T57BLJD6RNJNVIA3KQVXCS4OKU/</guid>
       <pubDate>Wed, 18 Nov 2026 14:30:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ロシアの爆撃機がベトナム中部に着陸 米NYT報道、日本領空侵犯の2機か</title>
-      <link>https://www.sankei.com/article/20261119-WBDVEEJGTZOILK7GJPQNF5W2GU/</link>
-      <description>米紙ニューヨーク・タイムズは18日、ロシアの長距離戦略爆撃機「ツポレフ95」2機が17日にベトナム中部ダナンに着陸したと報じた。衛星画像を基に伝えた。日本の防…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261119-WBDVEEJGTZOILK7GJPQNF5W2GU/</guid>
-      <pubDate>Thu, 19 Nov 2026 07:41:47 +0900</pubDate>
     </item>
     <item>
       <title>1年で2カ月しか獲れない貴重な「セコガニ」 訳あり品としてお買い得価格で販売中！</title>
@@ -149,6 +135,27 @@
       <pubDate>Fri, 20 Nov 2026 14:30:00 +0900</pubDate>
     </item>
     <item>
+      <title>巨人の坂本勇人内野手、田中将大投手は減額で更改 ともに単年契約で21年目の来季へ</title>
+      <link>https://www.sankei.com/article/20261120-FNRL3JDZYZMVREYLRV2EAJU4DE/</link>
+      <description>巨人の坂本勇人内野手が20日、東京都内の球団事務所で契約交渉し、5000万円減の年俸2億5000万円で単年契約を結んだ。プロ20年目の今季は打率1割7分5厘、…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261120-FNRL3JDZYZMVREYLRV2EAJU4DE/</guid>
+      <pubDate>Fri, 20 Nov 2026 18:49:35 +0900</pubDate>
+    </item>
+    <item>
+      <title>高橋一生さん降板舞台、代役に北村有起哉さん</title>
+      <link>https://www.sankei.com/article/20261123-JVY2CUNESBLTLHA5D6HLEEFBJA/</link>
+      <description>俳優の高橋一生さん（45）が、公演中に手を開放骨折して降板した舞台「THE BEE」（東京・本多劇場）について、主催する「NODA・MAP」は23日、俳優の北…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261123-JVY2CUNESBLTLHA5D6HLEEFBJA/</guid>
+      <pubDate>Mon, 23 Nov 2026 14:18:14 +0900</pubDate>
+    </item>
+    <item>
+      <title>スイスが北朝鮮団体に制裁 ウクライナから子供連れ去り、金与正氏が反発・対抗措置</title>
+      <link>https://www.sankei.com/article/20261124-HC6IBQ2V45NUXKGUXSV4JCPYNM/</link>
+      <description>スイス政府は11月上旬、ロシアが侵攻先のウクライナから子どもを連れ去った問題に関与したとして、北朝鮮東部江原道松濤園のキャンプ場の運営団体を制裁対象に加えた。…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261124-HC6IBQ2V45NUXKGUXSV4JCPYNM/</guid>
+      <pubDate>Tue, 24 Nov 2026 08:59:29 +0900</pubDate>
+    </item>
+    <item>
       <title>G-SHOCK、セイコー、シチズン─メイド・イン・ジャパン限定モデル3選</title>
       <link>https://www.sankei.com/article/20261126-DITVVK4K2FIA3A5KVISQLUFSEA/</link>
       <description>日本の時計ブランドが、世界の愛好家から熱い視線を集めている。そんななかでも強いこだわりが光る限定モデルを厳選紹介。</description>
@@ -163,11 +170,25 @@
       <pubDate>Fri, 27 Nov 2026 11:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>乾燥・のどの不快感に、いつでもどこでも直接アプローチ。毎日の新習慣「Medi Labo（メディラボ） のどらくミスト」</title>
+      <link>https://www.sankei.com/article/20261127-6YQHIG6E4RDG5KNYYNGNKGNUOM/</link>
+      <description>空気の乾燥が気になる季節や、一年中稼働するエアコンの風、仕事や会話での声の使いすぎなど、私たちののどは日常的に過酷な乾燥環境にさらされています。朝起きたときの…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261127-6YQHIG6E4RDG5KNYYNGNKGNUOM/</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>イタリアのメローニ首相がウクライナのゼレンスキー大統領に苦言 リビアでの露軍艦攻撃で</title>
       <link>https://www.sankei.com/article/20261128-WHCDTA4ZKJIBVO4UZ26X7Z7VZU/</link>
       <description>イタリアのメローニ首相は27日、ウクライナのゼレンスキー大統領と電話会談し、同国がリビアの海軍基地でロシア軍艦を攻撃したことについて、リビアの主権を侵害し、地…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261128-WHCDTA4ZKJIBVO4UZ26X7Z7VZU/</guid>
       <pubDate>Sat, 28 Nov 2026 10:55:13 +0900</pubDate>
+    </item>
+    <item>
+      <title>広島戦力外の矢野雅哉、複数オファー明かす「韓国かNPBか台湾か」</title>
+      <link>https://www.sankei.com/article/20261130-THTJ6WOP7FLMDCMLHHMIZBD53I/</link>
+      <description>「ゾンビたばこ」と呼ばれる指定薬物を巡る騒動があり、広島を今季限りで戦力外となった矢野が30日、国内外の複数のチームからオファーがあったと明かし「韓国かNPB…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261130-THTJ6WOP7FLMDCMLHHMIZBD53I/</guid>
+      <pubDate>Mon, 30 Nov 2026 16:26:30 +0900</pubDate>
     </item>
     <item>
       <title>「Ignite on Tour Japan On-demand」世界有数のサイバーセキュリティカンファレンスをオンデマンド配信中</title>
@@ -184,25 +205,11 @@
       <pubDate>Tue, 01 Dec 2026 17:47:24 +0900</pubDate>
     </item>
     <item>
-      <title>寒い冬をピンポイントで快適に！「使う場所・シーン特化型」おすすめ暖房器具</title>
-      <link>https://www.sankei.com/article/20261202-FDXFKU6UUBB4FM3VT7CA7EX75A/</link>
-      <description>エアコンだけでは足元が冷える、脱衣所やキッチンが寒い、寝室の乾燥や運転音が気になる……。そんな冬の「ちょっとここだけ暖めたい！」というお悩みは、使う場所や目的…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261202-FDXFKU6UUBB4FM3VT7CA7EX75A/</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>トランプ政権が日本のパトリオットの増産を拒否 米報道、米国内の生産ラインに影響懸念か</title>
-      <link>https://www.sankei.com/article/20261207-DT7MFVHQG5K3DF6JSONWNFVQLI/</link>
-      <description>【ワシントン＝杉本康士】米ブルームバーグ通信は6日、トランプ米政権が日本国内での地対空誘導弾パトリオット（PAC3）増産を求めた日本政府の要請を拒否していると…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261207-DT7MFVHQG5K3DF6JSONWNFVQLI/</guid>
-      <pubDate>Mon, 07 Dec 2026 11:17:20 +0900</pubDate>
-    </item>
-    <item>
-      <title>中国外務省、馬喰町駅突き落とし事件で「遺憾の意」 「反日教育は存在しない」と反発も</title>
-      <link>https://www.sankei.com/article/20261207-FK5USZMEOZIL7JI2FZBECYVNRI/</link>
-      <description>【北京＝三塚聖平】中国外務省の毛寧報道官は7日の記者会見で、東京のJR馬喰町駅のホームで女子大生が中国人留学生に突き落とされて死亡した事件に関し、「誰もが見た…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261207-FK5USZMEOZIL7JI2FZBECYVNRI/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:55:25 +0900</pubDate>
+      <title>抗菌薬原薬の工場、富山に完成 中国100％依存から脱却、国内で安定生産 28年供給へ</title>
+      <link>https://www.sankei.com/article/20261207-IDNGOU5BWJL63AMYKL7JHZ6SRQ/</link>
+      <description>富士フイルム富山化学（東京）は7日、富山市内で建設を進めてきたペニリシン系抗菌薬原薬工場の完成式を現地で行った。日本が中国に依存している原薬の一つ「アンピシリ…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261207-IDNGOU5BWJL63AMYKL7JHZ6SRQ/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:31:00 +0900</pubDate>
     </item>
     <item>
       <title>「2027年版」航空新聞社 航空カレンダー全5種ラインナップ紹介 世界の軍用機・旅客機から航空自衛隊まで</title>
@@ -240,6 +247,13 @@
       <pubDate>Sat, 12 Dec 2026 14:30:00 +0900</pubDate>
     </item>
     <item>
+      <title>馬喰町駅ホーム突き落とし、新潮「『中国人留学生』を死刑にできない日本」花田紀凱 花田紀凱の週刊誌ウォッチング（1108）</title>
+      <link>https://www.sankei.com/article/20261213-VOVHP2TKDVP3HOEWKPE2HRZJMU/</link>
+      <description>今月号の『文芸春秋』を見て、驚いた、というよりあきれた。</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261213-VOVHP2TKDVP3HOEWKPE2HRZJMU/</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>河合塾「総合型・学校推薦型選抜対策プログラム」を1月開講 早い対策で志望校の要求に到達 一般選抜の準備と上手に両立させるコツは？[Sponsored]</title>
       <link>https://www.sankei.com/article/20261214-RQLKEYV2UVDQ3OZISWM5OWXHNI/</link>
       <description>大学入試で年々、「総合型選抜」「学校推薦型選抜」の存在感が高まっている。だが、手探りで臨んでいる受験生が多いのが実情だ。大手予備校「河合塾」は「総合型・学校推…</description>
@@ -252,13 +266,6 @@
       <description>温かいお風呂にゆったりと浸かってホッと一息。心も体もリフレッシュする至福の時間ですが、冬場の浴室はキンキンに冷え切っていて、湯船に浸かるまでがつらい、なんてお…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261215-TTQHQC5YAZHP5PL6OEILI25TR4/</guid>
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>「日本の首相も気分を害するだろう」食事しながら討議提案 トランプ氏、独特な気遣い</title>
-      <link>https://www.sankei.com/article/20261216-7TI2NOKPDZF25JY5LMR2H5XSKA/</link>
-      <description>トランプ米大統領は15日、米マイアミ近郊のドラルで開かれた20カ国・地域首脳会議（G20サミット）2日目の全体会合の冒頭、時間短縮のため昼食を取りながら討議す…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261216-7TI2NOKPDZF25JY5LMR2H5XSKA/</guid>
-      <pubDate>Wed, 16 Dec 2026 12:01:08 +0900</pubDate>
     </item>
     <item>
       <title>ヤンマーがノルウェーの養殖設備大手を約1000億円で買収 日本の水産業をどう変えるか</title>
@@ -296,13 +303,6 @@
       <pubDate>Sun, 20 Dec 2026 14:30:00 +0900</pubDate>
     </item>
     <item>
-      <title>アシアナ操縦士、日本語で「今までお世話になりました」 成田空港管制官は韓国語でお別れ</title>
-      <link>https://www.sankei.com/article/20261221-EFAAXPODI5HALMHK775RWVHSOI/</link>
-      <description>韓国航空業界トップの大韓航空と統合した第2位のアシアナ航空は、16日夜の成田―仁川便が最後のフライトとなった。成田空港の地上管制官とアシアナの機長とみられる操…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261221-EFAAXPODI5HALMHK775RWVHSOI/</guid>
-      <pubDate>Mon, 21 Dec 2026 10:15:00 +0900</pubDate>
-    </item>
-    <item>
       <title>山頂からの絶景に「最高！」 鹿狼山ハイキングで福島・新地町の魅力体験[Sponsored]</title>
       <link>https://www.sankei.com/article/20261221-QKPRQFZ6ONFDBPNGX2YEPNOTBA/</link>
       <description>東日本大震災からの復興が進む福島県新地町の魅力を体験する「全国絶景低山100選定記念！新地町・鹿狼山ハイキング」（主催・新地町）が11月21日に行われた。東京…</description>
@@ -322,13 +322,6 @@
       <description>ロイター通信は21日、トランプ米政権の「相互関税」などの還付金を巡り、「プレイステーション」の購入者がソニーグループのゲーム子会社に一部を支払うよう求めた訴訟…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261222-N5C7J23PFVIUNCGHXORNQN6OYQ/</guid>
       <pubDate>Tue, 22 Dec 2026 14:11:36 +0900</pubDate>
-    </item>
-    <item>
-      <title>ウズベキスタン「日本で1万人以上の就労」目指す ロシアの移民規制で行き先多角化</title>
-      <link>https://www.sankei.com/article/20261222-LKRIKBB57RJYDNBJMOSNFVRUMM/</link>
-      <description>中央アジア最大の人口を誇るウズベキスタンが、日本で1万人以上の就労を目指し人材育成を本格化させている。日本で人手不足が深刻な運転手や介護の職業技能や日本語を学…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261222-LKRIKBB57RJYDNBJMOSNFVRUMM/</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 +0900</pubDate>
     </item>
     <item>
       <title>偽情報で台湾分断を図る中国 統一地方選後も止まらぬ「認知戦」 総統選まで続く可能性も グローバルレビュー</title>
@@ -352,11 +345,11 @@
       <pubDate>Wed, 23 Dec 2026 10:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>安保3文書改定 産は弾薬調達が最優先と訴え 防衛力強化を危惧する朝毎東 社説検証</title>
-      <link>https://www.sankei.com/article/20261223-7IVUU6V7EBOAHGFYBBGT2OBT6A/</link>
-      <description>高市早苗政権が国家安全保障戦略など新たな安保関連3文書を閣議決定した。4年ぶりの改定だ。ドローン（無人機）やAI（人工知能）を用いる「新しい戦い方」に対応す…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261223-7IVUU6V7EBOAHGFYBBGT2OBT6A/</guid>
-      <pubDate>Wed, 23 Dec 2026 13:00:00 +0900</pubDate>
+      <title>トランプ氏が米赤十字建物取得で「退任後に寄付」と言明 「腐敗した自己取引」と野党幹部</title>
+      <link>https://www.sankei.com/article/20261223-QOUCFH5REZKELCAKXWVAJENIY4/</link>
+      <description>【ワシントン＝杉本康士】トランプ米大統領は22日、自身の記念図書館財団がホワイトハウスに隣接する米赤十字社の建物を取得する契約を結んだとSNSで発表した。米フ…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261223-QOUCFH5REZKELCAKXWVAJENIY4/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:06:36 +0900</pubDate>
     </item>
     <item>
       <title>年末年始の「おうち時間」を極上のぬくもりに。電気代を抑えながらとろける「あったかグッズ」</title>
@@ -380,6 +373,13 @@
       <pubDate>Wed, 23 Dec 2026 14:30:00 +0900</pubDate>
     </item>
     <item>
+      <title>北海道の老舗ホテル「水明閣」自己破産 竹鶴政孝が名付け親、アユ料理で有名も宴会需要減</title>
+      <link>https://www.sankei.com/article/20261223-5S5364MG6ZJ4FEQBSMVVIKNE3Q/</link>
+      <description>ニッカウヰスキー創業者の竹鶴政孝氏が〝名付け親〟になったことで知られる北海道余市町の「ホテル水明閣」を運営していた「水明閣」が今月18日に事業を停止し、札幌地…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261223-5S5364MG6ZJ4FEQBSMVVIKNE3Q/</guid>
+      <pubDate>Wed, 23 Dec 2026 14:40:14 +0900</pubDate>
+    </item>
+    <item>
       <title>中国商務省が日系2社に罰金125億円 信越化学の現地法人など ガリウムの無許可輸出で</title>
       <link>https://www.sankei.com/article/20261223-E27AW2BQN5L27LYG56TMVF7ZRY/</link>
       <description>【北京＝三塚聖平】中国商務省は23日、当局の許可を得ずに半導体材料に使うレアメタル（希少金属）のガリウムを大量に輸出していたとして信越化学工業の中国法人など日…</description>
@@ -387,39 +387,11 @@
       <pubDate>Wed, 23 Dec 2026 16:21:30 +0900</pubDate>
     </item>
     <item>
-      <title>知人女性にわいせつ行為で小学教頭免職 「被害者望んでいると」 宮城県教委</title>
-      <link>https://www.sankei.com/article/20261223-6E33J5FWIJOWXJS3WEEPMCXZ6M/</link>
-      <description>宮城県教育委員会は23日、知人女性にわいせつな行為をしたとして、同県加美町立小野田小学校の男性教頭（49）を懲戒免職処分とした。県警は9月、教頭を不同意性交の…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261223-6E33J5FWIJOWXJS3WEEPMCXZ6M/</guid>
-      <pubDate>Wed, 23 Dec 2026 18:40:17 +0900</pubDate>
-    </item>
-    <item>
-      <title>＜朝の詩＞ハッピー・Xマス</title>
-      <link>https://www.sankei.com/article/20261224-6O6TDBL4ANABHNVJX7XYBYIHZY/</link>
-      <description>久々に聴くビートルズ この曲が世に出たのは 55年前のこと （戦争はまだ 終わらないのかい？） ジョンレノンの声が 聞こえてくるかのよう この曲を聴くと 人は…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261224-6O6TDBL4ANABHNVJX7XYBYIHZY/</guid>
-      <pubDate>Thu, 24 Dec 2026 05:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ローマ教皇、ウクライナに連帯 Xマス前にゼレンスキー大統領と電話</title>
-      <link>https://www.sankei.com/article/20261224-ITN4T4CP3ZLXXPHD7QZS5Z273Y/</link>
-      <description>ローマ教皇レオ14世は23日、ウクライナのゼレンスキー大統領と電話会談した。クリスマスを前に、ロシアの侵攻を受けるウクライナの国民への連帯を表明し、公正で持続…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261224-ITN4T4CP3ZLXXPHD7QZS5Z273Y/</guid>
-      <pubDate>Thu, 24 Dec 2026 06:52:27 +0900</pubDate>
-    </item>
-    <item>
       <title>ローマ市営地下鉄に日立レール製造の新車両 試乗の市長「非常に優れている」</title>
       <link>https://www.sankei.com/article/20261224-WDAJ57O6UBOMNCZZQRRKCZLFYM/</link>
       <description>ローマ市営地下鉄に日立製作所傘下の日立レールが製造した新車両が導入されることになり、グアルティエーリ市長らが23日、試乗した。A、B、Cの3線ある路線のうちB…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261224-WDAJ57O6UBOMNCZZQRRKCZLFYM/</guid>
       <pubDate>Thu, 24 Dec 2026 06:54:25 +0900</pubDate>
-    </item>
-    <item>
-      <title>トランプ氏がイーストウッドさんを称賛「保守的思想を口にする勇気を持った数少ない存在」</title>
-      <link>https://www.sankei.com/article/20261224-S4GIHLAQVBLRZH7KIS4YYKQF74/</link>
-      <description>トランプ米大統領は23日、22日に死去した米俳優クリント・イーストウッドさんについて「（リベラルとされる）ハリウッドで保守的な思想を口にする勇気を持っていた数…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261224-S4GIHLAQVBLRZH7KIS4YYKQF74/</guid>
-      <pubDate>Thu, 24 Dec 2026 06:57:04 +0900</pubDate>
     </item>
     <item>
       <title>「保守的な考え公言する勇気を持った人物」 トランプ氏、俳優のイーストウッドさんを称賛</title>
@@ -485,18 +457,18 @@
       <pubDate>Thu, 24 Dec 2026 10:09:57 +0900</pubDate>
     </item>
     <item>
-      <title>「悪代官と越後屋」と呼ばれた大島、漆原両氏が高市政権に苦言「おごり見えてきてないか」</title>
-      <link>https://www.sankei.com/article/20261224-YV37JNPK4FHLZKYMCOT3LIXK6A/</link>
-      <description>自民党と公明党の連立政権で国会運営を担い、息の合う姿から政界で「悪代官と越後屋」と呼ばれた大島理森元衆院議長と漆原良夫元公明党国対委員長が23日のBS11番組…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261224-YV37JNPK4FHLZKYMCOT3LIXK6A/</guid>
-      <pubDate>Thu, 24 Dec 2026 11:06:25 +0900</pubDate>
-    </item>
-    <item>
       <title>中国山西省の化学工場爆発で5人不明 千人以上避難</title>
       <link>https://www.sankei.com/article/20261224-IG4V5XPEVVPIHOOBK7PDL2XEV4/</link>
       <description>中国国営中央テレビによると、山西省運城市新絳県の開発区にある化学工場で23日夜、大きな爆発があった。工場では当時15人が勤務しており、5人が行方不明となり、1…</description>
       <guid isPermaLink="false">https://www.sankei.com/article/20261224-IG4V5XPEVVPIHOOBK7PDL2XEV4/</guid>
       <pubDate>Thu, 24 Dec 2026 11:49:48 +0900</pubDate>
+    </item>
+    <item>
+      <title>菅野が3季ぶり巨人復帰 背番号は18番「結果で恩返しを」</title>
+      <link>https://www.sankei.com/article/20261224-NL5NS3BFEJNH5LMMN2HCAZS66U/</link>
+      <description>巨人は24日、今季は米大リーグのロッキーズでプレーした菅野智之投手（37）と契約合意したと発表した。3季ぶりの復帰で、背番号は「18」。球団を通じ「世界で磨い…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261224-NL5NS3BFEJNH5LMMN2HCAZS66U/</guid>
+      <pubDate>Thu, 24 Dec 2026 11:50:31 +0900</pubDate>
     </item>
     <item>
       <title>ロシア当局に拘束の北海道新聞記者と領事が面会 3回目、健康問題なし</title>
@@ -520,18 +492,67 @@
       <pubDate>Thu, 24 Dec 2026 12:54:31 +0900</pubDate>
     </item>
     <item>
-      <title>「虎一筋でいく」阪神の中野拓夢、5年20億円の大型契約 来季FA権取得見込みで考慮</title>
-      <link>https://www.sankei.com/article/20261224-4K4S3FAPCJOQPHY6RANCXSV27A/</link>
-      <description>阪神の中野拓夢内野手（30）が24日、兵庫県西宮市の球団事務所で契約更改交渉に臨み、5年契約20億円でサインした。プロ7年目を迎える来季は、順調なら国内フリー…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261224-4K4S3FAPCJOQPHY6RANCXSV27A/</guid>
-      <pubDate>Thu, 24 Dec 2026 12:57:23 +0900</pubDate>
+      <title>日系大手の中国新車販売は11月も3社が2桁のマイナス 地元勢の伸長など三重苦が逆風に</title>
+      <link>https://www.sankei.com/article/20261224-BAPDOVNWVZJPXL4CDHCFBYBXHE/</link>
+      <description>【北京＝三塚聖平】日系自動車大手3社の中国市場における11月の新車販売台数が24日、出そろった。トヨタ自動車が前年同月比22.0％減の12万1000台となり、…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261224-BAPDOVNWVZJPXL4CDHCFBYBXHE/</guid>
+      <pubDate>Thu, 24 Dec 2026 13:52:36 +0900</pubDate>
     </item>
     <item>
-      <title>本土復帰後初、泡盛の製造免許取得 「焼酎特区」沖縄・南城のスタートアップ企業</title>
-      <link>https://www.sankei.com/article/20261224-U4A27YJZYRJY5AE65FCGKO6PNI/</link>
-      <description>沖縄県南城市のスタートアップ企業「LANDO」は24日、県の伝統的な蒸留酒「泡盛」の製造免許を取得したと発表した。需給バランス維持の観点から泡盛の製造免許は長…</description>
-      <guid isPermaLink="false">https://www.sankei.com/article/20261224-U4A27YJZYRJY5AE65FCGKO6PNI/</guid>
-      <pubDate>Thu, 24 Dec 2026 12:58:49 +0900</pubDate>
+      <title>中国も「貿易休戦」6カ月延長を発表 商務省は米国との経済・貿易関係の「安定発展」強調</title>
+      <link>https://www.sankei.com/article/20261224-6IKLLQVAP5ITLOY6DGH3BKL7FI/</link>
+      <description>【北京＝三塚聖平】中国商務省は24日、米国と高関税や輸出規制の新規発動を相互に停止する貿易戦争の「休戦」を来年7月10日まで6カ月延長することで合意したと発表…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261224-6IKLLQVAP5ITLOY6DGH3BKL7FI/</guid>
+      <pubDate>Thu, 24 Dec 2026 14:18:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>「高給の仕事」東南アジアから偽の求人でロシア軍へ…400人超雇い兵か 前線で死亡も</title>
+      <link>https://www.sankei.com/article/20261224-TDSJ63IARBOJZEJVYNQUI76BMQ/</link>
+      <description>高給をうたう偽の求人に誘われロシアに渡った東南アジア出身者が、強制的にウクライナ侵攻の前線に送られたとの訴えが相次いでいる。ウクライナ当局によると今年に入って…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261224-TDSJ63IARBOJZEJVYNQUI76BMQ/</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>エイブラムス戦車も初参加 台湾軍が大規模実弾演習 頼総統「平和守るには実力必要」</title>
+      <link>https://www.sankei.com/article/20261224-HR7APPRWQJMQDP7E4C5L7JHXVU/</link>
+      <description>【恒春（台湾南部）＝西見由章】台湾の国防部（国防省に相当）は24日、南部・屛東県恒春の演習場で、中国軍の上陸侵攻を想定した陸海空軍合同の大規模実弾演習を内外メ…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261224-HR7APPRWQJMQDP7E4C5L7JHXVU/</guid>
+      <pubDate>Thu, 24 Dec 2026 15:04:05 +0900</pubDate>
+    </item>
+    <item>
+      <title>天皇陛下、高市早苗首相や閣僚ら招き昼食会ご主催 「体に気をつけて」とねぎらわれる</title>
+      <link>https://www.sankei.com/article/20261224-67FRYURNNFLLTEJVSSFIWSC2DU/</link>
+      <description>天皇陛下は24日、高市早苗首相や閣僚らを皇居・宮殿に招き、午餐（ごさん、昼食会）を催された。秋篠宮さまも陪席された。午餐に先立ち、陛下は「皆さんが日夜、国務に…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261224-67FRYURNNFLLTEJVSSFIWSC2DU/</guid>
+      <pubDate>Thu, 24 Dec 2026 15:15:34 +0900</pubDate>
+    </item>
+    <item>
+      <title>韓国軍、竹島周辺で今年2回目の訓練 韓国メディア「安保3文書改定が影響か」</title>
+      <link>https://www.sankei.com/article/20261224-Z2JDVYR46FORTLA6NWKF6P2STY/</link>
+      <description>【ソウル＝時吉達也】韓国軍が22日、韓国が不法占拠する竹島（島根県隠岐の島町）周辺の海域で「領土守護訓練」を実施したことが24日、明らかになった。韓国メディア…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261224-Z2JDVYR46FORTLA6NWKF6P2STY/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:14:22 +0900</pubDate>
+    </item>
+    <item>
+      <title>ナゲッツ八村塁、先発出場で12得点6リバウンド チームは2連勝 米バスケNBA</title>
+      <link>https://www.sankei.com/article/20261224-YCYRYXRIE5IW7MMTHWVQJICDOM/</link>
+      <description>米プロバスケットボールNBAは23日、各地で行われ、ナゲッツの八村塁は敵地ロサンゼルスでのレーカーズ戦に先発出場し、30分6秒のプレーで12得点、6リバウンド…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261224-YCYRYXRIE5IW7MMTHWVQJICDOM/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:18:33 +0900</pubDate>
+    </item>
+    <item>
+      <title>春高バレー出場校・選手一覧 東海ブロック女子4校</title>
+      <link>https://www.sankei.com/article/20261224-FKHYHBRR6NCUZEWSTETJ5YCMDQ/</link>
+      <description>JVA第79回全日本バレーボール高等学校選手権大会（春高バレー）が、2027年1月4日開幕します。東海ブロックの女子4校（富士見、豊橋中央、岐阜第一、三重）の…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261224-FKHYHBRR6NCUZEWSTETJ5YCMDQ/</guid>
+      <pubDate>Thu, 24 Dec 2026 17:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>春高バレー出場校・選手一覧 北海道・東北ブロック男子8校</title>
+      <link>https://www.sankei.com/article/20261224-5JHIN75F3JFA3KEZUM2ORJ3CPE/</link>
+      <description>JVA第79回全日本バレーボール高等学校選手権大会（春高バレー）が、2027年1月4日開幕します。北海道・東北ブロックの男子8校（東海大札幌、札幌大谷、弘前工…</description>
+      <guid isPermaLink="false">https://www.sankei.com/article/20261224-5JHIN75F3JFA3KEZUM2ORJ3CPE/</guid>
+      <pubDate>Thu, 24 Dec 2026 17:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
